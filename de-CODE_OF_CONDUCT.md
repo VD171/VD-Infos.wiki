@@ -1,0 +1,50 @@
+**Languages:** [English](CODE_OF_CONDUCT) | [العربية](ar-CODE_OF_CONDUCT) | [Čeština](cs-CODE_OF_CONDUCT) | Deutsch | [Español](es-CODE_OF_CONDUCT) | [فارسی](fa-CODE_OF_CONDUCT) | [Français](fr-CODE_OF_CONDUCT) | [हिन्दी](hi-CODE_OF_CONDUCT) | [Bahasa Indonesia](id-CODE_OF_CONDUCT) | [Italiano](it-CODE_OF_CONDUCT) | [日本語](ja-CODE_OF_CONDUCT) | [한국어](ko-CODE_OF_CONDUCT) | [Nederlands](nl-CODE_OF_CONDUCT) | [Polski](pl-CODE_OF_CONDUCT) | [Português](pt-CODE_OF_CONDUCT) | [Русский](ru-CODE_OF_CONDUCT) | [Svenska](sv-CODE_OF_CONDUCT) | [ไทย](th-CODE_OF_CONDUCT) | [Türkçe](tr-CODE_OF_CONDUCT) | [Українська](uk-CODE_OF_CONDUCT) | [Tiếng Việt](vi-CODE_OF_CONDUCT) | [中文](zh-CODE_OF_CONDUCT)
+
+---
+
+# Verhaltenskodex
+
+## Unser Versprechen
+
+Wir als Mitglieder, Mitwirkende und Betreuer verpflichten uns, die Teilnahme an der
+VD Infos-Gemeinschaft für alle zu einer belästigungsfreien Erfahrung zu machen,
+unabhängig von Alter, Körpergröße, sichtbarer oder unsichtbarer Behinderung,
+Ethnizität, Geschlechtsmerkmalen, Geschlechtsidentität und -ausdruck,
+Erfahrungsstand, Bildung, sozioökonomischem Status, Nationalität, persönlichem
+Erscheinungsbild, Rasse, Religion oder sexueller Identität und Orientierung.
+
+## Unsere Standards
+
+Beispiele für Verhalten, das zu einem positiven Umfeld beiträgt:
+
+- Respektvoller Umgang mit unterschiedlichen Meinungen, Standpunkten und Erfahrungen.
+- Konstruktives Feedback geben und würdevoll annehmen.
+- Sich auf das konzentrieren, was für die Gemeinschaft am besten ist.
+- Empathie gegenüber anderen Menschen zeigen.
+
+Beispiele für inakzeptables Verhalten:
+
+- Trolling, beleidigende oder herabwürdigende Kommentare sowie persönliche oder
+  politische Angriffe.
+- Öffentliche oder private Belästigung.
+- Veröffentlichung privater Informationen anderer ohne ausdrückliche Erlaubnis.
+- Anderes Verhalten, das in einem beruflichen Umfeld vernünftigerweise als unangemessen
+  angesehen werden könnte.
+
+## Durchsetzung
+
+Fälle von missbräuchlichem, belästigendem oder anderweitig inakzeptablem Verhalten können
+dem Betreuer unter **vd.priv8@pm.me** gemeldet werden. Alle Beschwerden werden umgehend
+und fair geprüft und untersucht. Der Betreuer ist verpflichtet, die Privatsphäre und
+Sicherheit der meldenden Person eines jeden Vorfalls zu respektieren.
+
+## Zuschreibung
+
+Dieser Verhaltenskodex ist angepasst vom [Contributor Covenant](https://www.contributor-covenant.org),
+Version 2.1.
+
+<!-- doc-footer -->
+
+---
+
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

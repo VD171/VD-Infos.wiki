@@ -1,0 +1,80 @@
+**Languages:** [English](BUILDING) | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | [Español](es-BUILDING) | [فارسی](fa-BUILDING) | [Français](fr-BUILDING) | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](id-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | [Русский](ru-BUILDING) | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | Türkçe | [Українська](uk-BUILDING) | [Tiếng Việt](vi-BUILDING) | [中文](zh-BUILDING)
+
+---
+
+# VD Infos'u derleme
+
+VD Infos standart bir Android Gradle projesidir: NDK aracılığıyla derlenen küçük bir yerel mercekle
+birlikte Kotlin ve Jetpack Compose. CI onu derleyebilir ve siz onu yerel olarak yeniden üretebilirsiniz.
+
+## Gereksinimler
+
+- Bir JDK (17 ile 21 arası) ve Android SDK.
+- Yerel mercek için Android NDK ve CMake (SDK'nin `cmake` bileşenine sahipseniz Gradle Android eklentisi
+  eşleşen bir CMake getirir).
+- `minSdk` 26, böylece derlemeler Android 8.0 ve daha yenisinde çalışır.
+
+## Hızlı başlangıç
+
+```sh
+# build both flavors, release
+./gradlew assembleRelease
+```
+
+Bu, flavor başına bir tane olmak üzere **iki APK** üretir:
+
+- **modern** (`SDK_35`) - katı modern sanal alan, kullanılacak derleme.
+- **compat** (`SDK_27`) - daha gevşek bir SELinux alanıyla daha eski bir hedef, yalnızca yan yana
+  karşılaştırma için.
+
+Çıktılar şuraya iner:
+
+```
+app/build/outputs/apk/modern/release/VDInfos-v<ver>-SDK_35-release.apk
+app/build/outputs/apk/compat/release/VDInfos-v<ver>-SDK_27-release.apk
+```
+
+Yineleme yaparken yalnızca bir flavor derlemek için:
+
+```sh
+./gradlew assembleModernRelease   # SDK_35 only
+./gradlew assembleCompatRelease   # SDK_27 only
+```
+
+## İmzalama
+
+Release derlemeleri **yerel ve işlenmemiş** bir anahtarla imzalanır (keystore ve özellikleri git
+tarafından yoksayılır). Onsuz, release görevi yine de derler ama APK imzasız çıkar. Kendi
+derlemelerinizi imzalamak için kendi keystore'unuzu sağlayın.
+
+## İki flavor
+
+Uygulama kasıtlı olarak iki flavor gönderir. Farklı API düzeylerini hedeflerler ve bu nedenle farklı
+Android sanal alan etki alanlarına düşerler, ki bu da karşılaştırma için kendi başına kullanışlıdır.
+Her ikisi de aynı kaynaktan derlenir; yalnızca hedef ve birkaç korumalı kod yolu farklıdır. Yerel koda
+veya flavor'a özgü bir yola dokunan bir değişiklik, yalnızca üzerinde yineleme yaptığınız flavor'da
+değil, **her iki** flavor'da derlenip kontrol edilmelidir.
+
+## Yerel mercek
+
+Yerel mercek, NDK tarafından küçük bir `.so` olarak derlenen, adıyla `RegisterNatives` aracılığıyla
+bağlanan, bağımlılıktan arınmış tek bir C++ çeviri birimidir. Normal Gradle derlemesinin bir parçası
+olarak derlenir; ayrı bir adım yoktur. Kandırılması zor olması gereken kısım olduğu için bilinçli
+olarak minik tutulur.
+
+## Şeylerin nerede olduğu
+
+```
+app/src/main/java/ru/vd171/vdinfos/   Kotlin: model, probes, engine, data, ui
+app/src/main/cpp/                     the native lens
+app/src/main/assets/data/             the plain-text detection lists (see Contributing)
+```
+
+Parçaların nasıl bir araya geldiği için [Mimari](tr-ARCHITECTURE) sayfasına ve koda dokunmadan bir
+algılama hedefinin nasıl ekleneceği için [Katkıda bulunma](tr-CONTRIBUTING) sayfasına bakın.
+
+<!-- doc-footer -->
+
+---
+
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

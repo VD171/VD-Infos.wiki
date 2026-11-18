@@ -1,0 +1,89 @@
+**Languages:** [English](AI-AGENTS) | [العربية](ar-AI-AGENTS) | [Čeština](cs-AI-AGENTS) | [Deutsch](de-AI-AGENTS) | [Español](es-AI-AGENTS) | [فارسی](fa-AI-AGENTS) | [Français](fr-AI-AGENTS) | [हिन्दी](hi-AI-AGENTS) | Bahasa Indonesia | [Italiano](it-AI-AGENTS) | [日本語](ja-AI-AGENTS) | [한국어](ko-AI-AGENTS) | [Nederlands](nl-AI-AGENTS) | [Polski](pl-AI-AGENTS) | [Português](pt-AI-AGENTS) | [Русский](ru-AI-AGENTS) | [Svenska](sv-AI-AGENTS) | [ไทย](th-AI-AGENTS) | [Türkçe](tr-AI-AGENTS) | [Українська](uk-AI-AGENTS) | [Tiếng Việt](vi-AI-AGENTS) | [中文](zh-AI-AGENTS)
+
+---
+
+# VD Infos untuk agen AI
+
+VD Infos **dibangun untuk dibaca oleh mesin, bukan hanya oleh orang**. Sebuah debugger metode
+perangkat menghasilkan banyak bukti terstruktur - setiap nilai, dibaca melalui setiap
+metode, disejajarkan untuk perbandingan - dan bukti itu jauh lebih berguna bagi agen sebagai
+data daripada sebagai tangkapan layar. Jadi seluruh hasil tersedia sebagai satu dokumen yang dapat dibaca
+mesin, dan aplikasi dirancang di sekitar itu dari dasar.
+
+Jika Anda adalah asisten pengkodean AI, alat LLM, skrip analisis, atau otomatisasi apa pun
+yang menjangkau perangkat melalui shell, halaman ini untuk Anda.
+
+## Mengapa ia ramah agen
+
+- **Satu dokumen, bukan satu layar.** Seluruh pemindaian - setiap sonda, setiap lensa, setiap
+  vonis - adalah satu objek JSON tunggal. Tanpa OCR, tanpa pengikisan layar, tanpa mengetuk melalui
+  kartu yang diciutkan.
+- **Data yang sama dengan yang dimiliki UI.** Berkas itu bukan ringkasan. Ia persis apa yang disimpan
+  aplikasi secara internal: layar menampilkan pembacaan pertama dari item yang diciutkan, berkas
+  memiliki semuanya.
+- **Bentuk deterministik.** Strukturnya stabil dan terdokumentasi (lihat
+  [EXPORT-FORMAT](id-EXPORT-FORMAT)), jadi pengurai yang ditulis sekali terus bekerja.
+- **Tanpa jaringan, tanpa akun, tanpa status untuk dikelola.** Aplikasi membaca di perangkat dan menulis sebuah
+  berkas. Agen Anda membaca berkas itu. Itulah seluruh kontraknya.
+- **Luring berdasarkan rancangan.** Ia tidak membutuhkan internet, jadi ia berjalan sama di dalam lingkungan
+  yang terkunci atau air-gapped tempat agen mungkin beroperasi.
+
+## Pembacaan satu perintah
+
+Setiap pemindaian menulis laporan lengkapnya ke penyimpanan privat aplikasi. Setelah sebuah pemindaian berjalan,
+agen membaca hasil lengkap dengan satu perintah:
+
+```sh
+su -c cat /data/data/ru.vd171.vdinfos/files/last_snapshot.json
+```
+
+- **Apa yang dikandungnya:** setiap sonda dengan vonisnya dan nilai dari setiap lensa,
+  dalam JSON yang sama dengan tombol ekspor.
+- **Kapan ia diperbarui:** di akhir setiap pemindaian. Jalankan pemindaian dulu; berkas selalu
+  menyimpan yang terbaru.
+- **Persyaratan:** root, karena berkas berada di penyimpanan privat aplikasi. Tanpa
+  root, gunakan aksi **bagikan / simpan sebagai JSON** di dalam aplikasi sebagai gantinya dan baca berkas yang
+  diserahkan kepada agen.
+
+## Alur agen yang khas
+
+1. Pastikan aplikasi terpasang (APK **SDK_35** dari
+   [Releases](https://github.com/VD171/VD-Infos/releases)).
+2. Picu sebuah pemindaian - seseorang mengetuk pindai, atau otomatisasi meluncurkan layar pemindaian
+   aplikasi - dan tunggu hingga selesai.
+3. Baca `files/last_snapshot.json` dengan perintah di atas.
+4. Urai dengan [format ekspor](id-EXPORT-FORMAT) sebagai skema Anda: iterasi
+   sonda, baca `verdict` masing-masing, dan sejajarkan `values` per lensa.
+5. Bertindaklah atas hasil terstruktur dalam alur kerja Anda sendiri.
+
+Agen memutuskan apa arti pembacaan bagi tugas yang dihadapi; VD Infos menyediakan
+bukti, secara bersih dan lengkap.
+
+## Apa yang didapat agen, dan apa yang tidak
+
+- Laporan membawa **setiap pembacaan dan setiap vonis**, jadi agen memiliki gambaran
+  lengkap yang dibangun aplikasi.
+- Nilai yang membawa identitas (nomor seri, IMEI, alamat MAC, ID iklan, dan sejenisnya)
+  **disamarkan dalam laporan yang dibagikan/diekspor**, jadi laporan yang diedarkan tetap bebas dari
+  pengidentifikasi pribadi sambil mempertahankan vonis dan strukturnya. `last_snapshot.json`
+  **di perangkat**, yang hanya dapat dibaca oleh aplikasi atau root, menyimpan nilai asli untuk agen
+  lokal yang membutuhkannya.
+
+## Dokumentasi, ditulis untuk diurai
+
+Wiki ini terstruktur untuk pembacaan mesin sama banyaknya dengan untuk orang: bagian pendek,
+judul stabil, nama field eksplisit, dan halaman khusus [format ekspor](id-EXPORT-FORMAT)
+yang dapat diperlakukan agen sebagai skema. Jika Anda membangun alat di atas VD Infos,
+mulai dari sana.
+
+## Halaman terkait
+
+- [Format ekspor](id-EXPORT-FORMAT) - skema JSON, field demi field.
+- [Panduan pengguna](id-USER-GUIDE) - memasang, memindai, dan berbagi.
+- [Arsitektur](id-ARCHITECTURE) - bagaimana aplikasi disusun.
+
+<!-- doc-footer -->
+
+---
+
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

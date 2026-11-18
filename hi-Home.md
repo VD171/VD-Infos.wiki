@@ -1,0 +1,30 @@
+**Languages:** [English](Home) | [العربية](ar-Home) | [Čeština](cs-Home) | [Deutsch](de-Home) | [Español](es-Home) | [فارسی](fa-Home) | [Français](fr-Home) | हिन्दी | [Bahasa Indonesia](id-Home) | [Italiano](it-Home) | [日本語](ja-Home) | [한국어](ko-Home) | [Nederlands](nl-Home) | [Polski](pl-Home) | [Português](pt-Home) | [Русский](ru-Home) | [Svenska](sv-Home) | [ไทย](th-Home) | [Türkçe](tr-Home) | [Українська](uk-Home) | [Tiếng Việt](vi-Home) | [中文](zh-Home)
+
+---
+
+# VD Infos
+
+  VD INFOS: device method debugger: read every device info by every method, then compare.
+
+## दस्तावेज़ीकरण
+
+- [[VD Infos उपयोगकर्ता गाइड|hi-USER-GUIDE]]
+- [[AI एजेंट्स के लिए VD Infos|hi-AI-AGENTS]]
+- [[एक्सपोर्ट प्रारूप|hi-EXPORT-FORMAT]]
+- [[आर्किटेक्चर|hi-ARCHITECTURE]]
+- [[VD Infos बिल्ड करना|hi-BUILDING]]
+- [[योगदान|hi-CONTRIBUTING]]
+- [[आचार संहिता|hi-CODE_OF_CONDUCT]]
+- [[सुरक्षा नीति|hi-SECURITY]]
+- [[प्राइवेसी|hi-PRIVACY]]
+- [[HMA-OSS|hi-HMA-OSS]]
+
+सभी भाषाएँ: [[Languages]]
+
+> यह विकी रिपॉज़िटरी के docs/ फ़ोल्डर से जेनरेट होती है।
+
+<!-- doc-footer -->
+
+---
+
+> _यह दस्तावेज़ Claude (Anthropic) से तैयार किया गया है और इसे VD171 द्वारा अनुरक्षित किया जाता है। सुधार और संशोधन का स्वागत है; देखें [CONTRIBUTING.md](hi-CONTRIBUTING)।_
