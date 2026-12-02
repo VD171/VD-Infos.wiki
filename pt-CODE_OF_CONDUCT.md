@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](pt-CODE_OF_CONDUCT) · [العربية](pt-CODE_OF_CONDUCT) · [Čeština](pt-CODE_OF_CONDUCT) · [Deutsch](pt-CODE_OF_CONDUCT) · [Español](pt-CODE_OF_CONDUCT) · [فارسی](pt-CODE_OF_CONDUCT) · [Français](pt-CODE_OF_CONDUCT) · [हिन्दी](pt-CODE_OF_CONDUCT) · [Bahasa Indonesia](pt-CODE_OF_CONDUCT) · [Italiano](pt-CODE_OF_CONDUCT) · [日本語](pt-CODE_OF_CONDUCT) · [한국어](pt-CODE_OF_CONDUCT) · [Nederlands](pt-CODE_OF_CONDUCT) · [Polski](pt-CODE_OF_CONDUCT) · Português · [Русский](pt-CODE_OF_CONDUCT) · [Svenska](pt-CODE_OF_CONDUCT) · [ไทย](pt-CODE_OF_CONDUCT) · [Türkçe](pt-CODE_OF_CONDUCT) · [Українська](pt-CODE_OF_CONDUCT) · [Tiếng Việt](pt-CODE_OF_CONDUCT) · [中文](pt-CODE_OF_CONDUCT)
+
+---
+
 # Código de conduta
 
 ## Nosso compromisso
@@ -45,4 +73,4 @@ versão 2.1.
 
 ---
 
-> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING)._
+> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas, veja [CONTRIBUTING.md](pt-CONTRIBUTING)._

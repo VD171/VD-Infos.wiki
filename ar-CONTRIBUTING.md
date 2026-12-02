@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ar-CONTRIBUTING) · العربية · [Čeština](ar-CONTRIBUTING) · [Deutsch](ar-CONTRIBUTING) · [Español](ar-CONTRIBUTING) · [فارسی](ar-CONTRIBUTING) · [Français](ar-CONTRIBUTING) · [हिन्दी](ar-CONTRIBUTING) · [Bahasa Indonesia](ar-CONTRIBUTING) · [Italiano](ar-CONTRIBUTING) · [日本語](ar-CONTRIBUTING) · [한국어](ar-CONTRIBUTING) · [Nederlands](ar-CONTRIBUTING) · [Polski](ar-CONTRIBUTING) · [Português](ar-CONTRIBUTING) · [Русский](ar-CONTRIBUTING) · [Svenska](ar-CONTRIBUTING) · [ไทย](ar-CONTRIBUTING) · [Türkçe](ar-CONTRIBUTING) · [Українська](ar-CONTRIBUTING) · [Tiếng Việt](ar-CONTRIBUTING) · [中文](ar-CONTRIBUTING)
+
+---
+
 # المساهمة
 
 شكرًا لاهتمامك بـ VD Infos. المساهمات مرحّب بها: قوائم الاكتشاف، والترجمات، وبلاغات
@@ -13,12 +41,12 @@
 `VDInfos/app/src/main/assets/data/`، لا ككود. إضافة هدف أو إزالته هي تحرير سطر واحد وفتح
 طلب سحب (pull request):
 
-- `*_apps.txt` - اسم حزمة واحد لكل سطر.
-- `props.txt` - كتالوج خصائص النظام، `CATEGORY<tab>key`.
-- `spoof_keys.txt` - مصفوفة الإعدادات، `key:TYPE`.
-- `known_certs.txt` - كتالوج شهادات التوقيع، `SHA-256<tab>owner` (التجزئة الكاملة، مأخوذة
+- `*_apps.txt`, اسم حزمة واحد لكل سطر.
+- `props.txt`, كتالوج خصائص النظام، `CATEGORY<tab>key`.
+- `spoof_keys.txt`, مصفوفة الإعدادات، `key:TYPE`.
+- `known_certs.txt`, كتالوج شهادات التوقيع، `SHA-256<tab>owner` (التجزئة الكاملة، مأخوذة
   من APK حقيقي باستخدام `apksigner verify --print-certs`).
-- ملفات `.txt` الأخرى - إدخال واحد لكل سطر (أجزاء من أسماء وحدات النواة، وأسماء الملفات،
+- ملفات `.txt` الأخرى, إدخال واحد لكل سطر (أجزاء من أسماء وحدات النواة، وأسماء الملفات،
   وهكذا).
 
 يبدأ `#` تعليقًا وتُتجاهَل الأسطر الفارغة. بعض الملفات تحزم بضعة حقول مفصولة بمسافات أو

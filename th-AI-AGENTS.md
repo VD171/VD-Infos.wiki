@@ -2,17 +2,45 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](th-AI-AGENTS) · [العربية](th-AI-AGENTS) · [Čeština](th-AI-AGENTS) · [Deutsch](th-AI-AGENTS) · [Español](th-AI-AGENTS) · [فارسی](th-AI-AGENTS) · [Français](th-AI-AGENTS) · [हिन्दी](th-AI-AGENTS) · [Bahasa Indonesia](th-AI-AGENTS) · [Italiano](th-AI-AGENTS) · [日本語](th-AI-AGENTS) · [한국어](th-AI-AGENTS) · [Nederlands](th-AI-AGENTS) · [Polski](th-AI-AGENTS) · [Português](th-AI-AGENTS) · [Русский](th-AI-AGENTS) · [Svenska](th-AI-AGENTS) · ไทย · [Türkçe](th-AI-AGENTS) · [Українська](th-AI-AGENTS) · [Tiếng Việt](th-AI-AGENTS) · [中文](th-AI-AGENTS)
+
+---
+
 # VD Infos สำหรับเอเจนต์ AI
 
-VD Infos **สร้างขึ้นเพื่อให้เครื่องอ่าน ไม่ใช่เฉพาะคนเท่านั้น** เครื่องมือดีบักเมธอดของอุปกรณ์ผลิตหลักฐานเชิงโครงสร้างจำนวนมาก -
-ทุกค่า อ่านผ่านทุกเมธอด จัดเรียงไว้เพื่อเปรียบเทียบ - และหลักฐานนั้นมีประโยชน์ต่อเอเจนต์มากกว่าในฐานะข้อมูลมากกว่าในฐานะภาพหน้าจอ
+VD Infos **สร้างขึ้นเพื่อให้เครื่องอ่าน ไม่ใช่เฉพาะคนเท่านั้น** เครื่องมือดีบักเมธอดของอุปกรณ์ผลิตหลักฐานเชิงโครงสร้างจำนวนมาก,
+ทุกค่า อ่านผ่านทุกเมธอด จัดเรียงไว้เพื่อเปรียบเทียบ, และหลักฐานนั้นมีประโยชน์ต่อเอเจนต์มากกว่าในฐานะข้อมูลมากกว่าในฐานะภาพหน้าจอ
 ดังนั้นผลลัพธ์ทั้งหมดจึงพร้อมใช้งานในรูปเอกสารเดียวที่เครื่องอ่านได้ และแอปถูกออกแบบรอบสิ่งนั้นตั้งแต่พื้นฐาน
 
 หากคุณเป็นผู้ช่วยเขียนโค้ด AI, เครื่องมือ LLM, สคริปต์วิเคราะห์ หรือระบบอัตโนมัติใด ๆ ที่เข้าถึงอุปกรณ์ผ่านเชลล์ หน้านี้มีไว้สำหรับคุณ
 
 ## เหตุใดมันจึงเป็นมิตรกับเอเจนต์
 
-- **เอกสารเดียว ไม่ใช่หน้าจอ** การสแกนทั้งหมด - ทุกโพรบ ทุกเลนส์ ทุกคำตัดสิน - เป็นออบเจกต์ JSON เดียว ไม่มี OCR
+- **เอกสารเดียว ไม่ใช่หน้าจอ** การสแกนทั้งหมด, ทุกโพรบ ทุกเลนส์ ทุกคำตัดสิน, เป็นออบเจกต์ JSON เดียว ไม่มี OCR
   ไม่มีการขูดหน้าจอ ไม่มีการแตะผ่านการ์ดที่ยุบอยู่
 - **ข้อมูลเดียวกับที่ UI มี** ไฟล์นี้ไม่ใช่บทสรุป มันคือสิ่งที่แอปเก็บไว้ภายในอย่างแน่นอน: หน้าจอแสดงการอ่านค่าแรกของรายการที่ยุบอยู่
   ไฟล์มีทั้งหมด
@@ -39,7 +67,7 @@ su -c cat /data/data/ru.vd171.vdinfos/files/last_snapshot.json
 ## โฟลว์ของเอเจนต์ทั่วไป
 
 1. ตรวจสอบให้แน่ใจว่าติดตั้งแอปแล้ว (APK **SDK_35** จาก [Releases](https://github.com/VD171/VD-Infos/releases))
-2. ทริกเกอร์การสแกน - คนแตะสแกน หรือระบบอัตโนมัติเปิดหน้าจอสแกนของแอป - และรอให้มันเสร็จสิ้น
+2. ทริกเกอร์การสแกน, คนแตะสแกน หรือระบบอัตโนมัติเปิดหน้าจอสแกนของแอป, และรอให้มันเสร็จสิ้น
 3. อ่าน `files/last_snapshot.json` ด้วยคำสั่งด้านบน
 4. แยกวิเคราะห์มันด้วย[รูปแบบการส่งออก](th-EXPORT-FORMAT) เป็นสคีมาของคุณ: วนซ้ำโพรบต่าง ๆ อ่าน `verdict` ของแต่ละตัว
    และจัดเรียง `values` แบบต่อเลนส์
@@ -62,9 +90,9 @@ su -c cat /data/data/ru.vd171.vdinfos/files/last_snapshot.json
 
 ## หน้าที่เกี่ยวข้อง
 
-- [รูปแบบการส่งออก](th-EXPORT-FORMAT) - สคีมา JSON ทีละฟิลด์
-- [คู่มือผู้ใช้](th-USER-GUIDE) - การติดตั้ง การสแกน และการแชร์
-- [สถาปัตยกรรม](th-ARCHITECTURE) - แอปถูกประกอบขึ้นอย่างไร
+- [รูปแบบการส่งออก](th-EXPORT-FORMAT), สคีมา JSON ทีละฟิลด์
+- [คู่มือผู้ใช้](th-USER-GUIDE), การติดตั้ง การสแกน และการแชร์
+- [สถาปัตยกรรม](th-ARCHITECTURE), แอปถูกประกอบขึ้นอย่างไร
 
 <!-- doc-footer -->
 

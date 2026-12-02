@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](hi-BUILDING) · [العربية](hi-BUILDING) · [Čeština](hi-BUILDING) · [Deutsch](hi-BUILDING) · [Español](hi-BUILDING) · [فارسی](hi-BUILDING) · [Français](hi-BUILDING) · हिन्दी · [Bahasa Indonesia](hi-BUILDING) · [Italiano](hi-BUILDING) · [日本語](hi-BUILDING) · [한국어](hi-BUILDING) · [Nederlands](hi-BUILDING) · [Polski](hi-BUILDING) · [Português](hi-BUILDING) · [Русский](hi-BUILDING) · [Svenska](hi-BUILDING) · [ไทย](hi-BUILDING) · [Türkçe](hi-BUILDING) · [Українська](hi-BUILDING) · [Tiếng Việt](hi-BUILDING) · [中文](hi-BUILDING)
+
+---
+
 # VD Infos बिल्ड करना
 
 VD Infos एक मानक Android Gradle परियोजना है: Kotlin और Jetpack Compose, NDK के ज़रिए बनाए गए
@@ -24,8 +52,8 @@ C++ में एक छोटे नेटिव लेंस के साथ�
 
 यह **दो APK** उत्पन्न करता है, प्रति फ़्लेवर एक:
 
-- **modern** (`SDK_35`) - सख़्त आधुनिक सैंडबॉक्स, उपयोग करने वाला बिल्ड।
-- **compat** (`SDK_27`) - एक पुराना API लक्ष्य, केवल अगल-बगल की तुलना के लिए।
+- **modern** (`SDK_35`), सख़्त आधुनिक सैंडबॉक्स, उपयोग करने वाला बिल्ड।
+- **compat** (`SDK_27`), एक पुराना API लक्ष्य, केवल अगल-बगल की तुलना के लिए।
 
 आउटपुट यहाँ आते हैं:
 
@@ -50,7 +78,7 @@ app/build/outputs/apk/compat/release/VDInfos-v<ver>-SDK_27-release.apk
 ## दो फ़्लेवर
 
 ऐप जानबूझकर दो फ़्लेवर शिप करता है। वे अलग-अलग API स्तरों को लक्षित करते हैं और एक ही स्रोत से बिल्ड
-होते हैं; केवल लक्ष्य और कुछ संरक्षित कोड पथ भिन्न होते हैं। एक ऐसा परिवर्तन जो नेटिव कोड या किसी
+होते हैं, केवल लक्ष्य और कुछ संरक्षित कोड पथ भिन्न होते हैं। एक ऐसा परिवर्तन जो नेटिव कोड या किसी
 फ़्लेवर-विशिष्ट पथ को छूता है, उसे केवल उस एक फ़्लेवर में नहीं जिस पर आप इटरेट कर रहे हैं, बल्कि
 **दोनों** फ़्लेवर में बिल्ड और जाँचा जाना चाहिए।
 
@@ -75,4 +103,4 @@ app/src/main/assets/data/             the plain-text detection lists (see Contri
 
 ---
 
-> _यह दस्तावेज़ Claude (Anthropic) से तैयार किया गया है और इसे VD171 द्वारा अनुरक्षित किया जाता है। सुधार और संशोधन का स्वागत है; देखें [CONTRIBUTING.md](hi-CONTRIBUTING)।_
+> _यह दस्तावेज़ Claude (Anthropic) से तैयार किया गया है और इसे VD171 द्वारा अनुरक्षित किया जाता है। सुधार और संशोधन का स्वागत है, देखें [CONTRIBUTING.md](hi-CONTRIBUTING)।_

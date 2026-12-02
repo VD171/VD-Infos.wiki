@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](fr-CONTRIBUTING) · [العربية](fr-CONTRIBUTING) · [Čeština](fr-CONTRIBUTING) · [Deutsch](fr-CONTRIBUTING) · [Español](fr-CONTRIBUTING) · [فارسی](fr-CONTRIBUTING) · Français · [हिन्दी](fr-CONTRIBUTING) · [Bahasa Indonesia](fr-CONTRIBUTING) · [Italiano](fr-CONTRIBUTING) · [日本語](fr-CONTRIBUTING) · [한국어](fr-CONTRIBUTING) · [Nederlands](fr-CONTRIBUTING) · [Polski](fr-CONTRIBUTING) · [Português](fr-CONTRIBUTING) · [Русский](fr-CONTRIBUTING) · [Svenska](fr-CONTRIBUTING) · [ไทย](fr-CONTRIBUTING) · [Türkçe](fr-CONTRIBUTING) · [Українська](fr-CONTRIBUTING) · [Tiếng Việt](fr-CONTRIBUTING) · [中文](fr-CONTRIBUTING)
+
+---
+
 # Contribuer
 
 Merci de votre intérêt pour VD Infos. Les contributions sont les bienvenues : listes de détection,
@@ -13,16 +41,16 @@ L'essentiel de ce que l'application recherche vit sous forme de **listes de text
 `VDInfos/app/src/main/assets/data/`, pas sous forme de code. Ajouter ou retirer une cible, c'est éditer
 une ligne et ouvrir une pull request :
 
-- `*_apps.txt` - un nom de paquet par ligne.
-- `props.txt` - le catalogue des propriétés système, `CATEGORY<tab>key`.
-- `spoof_keys.txt` - la matrice des réglages, `key:TYPE`.
-- `known_certs.txt` - le catalogue des certificats de signature, `SHA-256<tab>owner` (le hash
+- `*_apps.txt`, un nom de paquet par ligne.
+- `props.txt`, le catalogue des propriétés système, `CATEGORY<tab>key`.
+- `spoof_keys.txt`, la matrice des réglages, `key:TYPE`.
+- `known_certs.txt`, le catalogue des certificats de signature, `SHA-256<tab>owner` (le hash
   complet, pris d'un vrai APK avec `apksigner verify --print-certs`).
-- autres fichiers `.txt` - une entrée par ligne (fragments de noms de modules du noyau, noms de fichiers,
+- autres fichiers `.txt`, une entrée par ligne (fragments de noms de modules du noyau, noms de fichiers,
   et ainsi de suite).
 
 Un `#` démarre un commentaire et les lignes vides sont ignorées. Certains fichiers condensent quelques champs séparés par des espaces ou
-des tabulations par ligne, ou des marqueurs facultatifs ; conservez la forme des lignes déjà présentes
+des tabulations par ligne, ou des marqueurs facultatifs, conservez la forme des lignes déjà présentes
 dans le fichier.
 
 ## Règles de base
@@ -51,7 +79,7 @@ exactement cela.
 ## Code
 
 - Compilez en release, jamais en debug. Testez sur un vrai appareil. Voir [Compiler](fr-BUILDING).
-- Gardez les commentaires hors du code ; les noms expliquent l'intention. Le seul en-tête est le banner
+- Gardez les commentaires hors du code, les noms expliquent l'intention. Le seul en-tête est le banner
   de licence en haut de chaque fichier source.
 - Respectez le style existant et gardez les changements ciblés.
 
@@ -64,4 +92,4 @@ En contribuant, vous acceptez que votre contribution soit sous licence
 
 ---
 
-> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues, voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

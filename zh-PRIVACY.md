@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](zh-PRIVACY) · [العربية](zh-PRIVACY) · [Čeština](zh-PRIVACY) · [Deutsch](zh-PRIVACY) · [Español](zh-PRIVACY) · [فارسی](zh-PRIVACY) · [Français](zh-PRIVACY) · [हिन्दी](zh-PRIVACY) · [Bahasa Indonesia](zh-PRIVACY) · [Italiano](zh-PRIVACY) · [日本語](zh-PRIVACY) · [한국어](zh-PRIVACY) · [Nederlands](zh-PRIVACY) · [Polski](zh-PRIVACY) · [Português](zh-PRIVACY) · [Русский](zh-PRIVACY) · [Svenska](zh-PRIVACY) · [ไทย](zh-PRIVACY) · [Türkçe](zh-PRIVACY) · [Українська](zh-PRIVACY) · [Tiếng Việt](zh-PRIVACY) · 中文
+
+---
+
 # 隐私
 
 隐私不是 VD Infos 的一个功能。它是全部要点。本页用你可以验证的直白措辞，确切地陈述应用对你的数据做什
@@ -25,7 +53,7 @@
 
 ## 导出会被遮蔽
 
-当你分享或保存一份报告时，承载身份的值 - 序列号、IMEI、MAC 地址、广告 ID 之类 - 在报告被写入之前**被遮
+当你分享或保存一份报告时，承载身份的值, 序列号、IMEI、MAC 地址、广告 ID 之类, 在报告被写入之前**被遮
 蔽**，这样你粘贴到公共帖子里的报告就不会泄露你自己的标识符。裁决与结构被保留；只有敏感值被删节。设备上
 的私有副本为你自己使用而保留真实值。
 

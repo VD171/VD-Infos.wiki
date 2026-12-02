@@ -2,11 +2,39 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](cs-EXPORT-FORMAT) · [العربية](cs-EXPORT-FORMAT) · Čeština · [Deutsch](cs-EXPORT-FORMAT) · [Español](cs-EXPORT-FORMAT) · [فارسی](cs-EXPORT-FORMAT) · [Français](cs-EXPORT-FORMAT) · [हिन्दी](cs-EXPORT-FORMAT) · [Bahasa Indonesia](cs-EXPORT-FORMAT) · [Italiano](cs-EXPORT-FORMAT) · [日本語](cs-EXPORT-FORMAT) · [한국어](cs-EXPORT-FORMAT) · [Nederlands](cs-EXPORT-FORMAT) · [Polski](cs-EXPORT-FORMAT) · [Português](cs-EXPORT-FORMAT) · [Русский](cs-EXPORT-FORMAT) · [Svenska](cs-EXPORT-FORMAT) · [ไทย](cs-EXPORT-FORMAT) · [Türkçe](cs-EXPORT-FORMAT) · [Українська](cs-EXPORT-FORMAT) · [Tiếng Việt](cs-EXPORT-FORMAT) · [中文](cs-EXPORT-FORMAT)
+
+---
+
 # Formát exportu
 
-Zpráva, kterou VD Infos exportuje - a `last_snapshot.json`, kterou zapisuje po každém
-skenu - je jeden objekt JSON se stabilním, zdokumentovaným tvarem. Tato stránka je
-schéma. Popisuje strukturu, aby ji nástroj mohl parsovat; nevypisuje jednotlivé sondy ani
+Zpráva, kterou VD Infos exportuje, a `last_snapshot.json`, kterou zapisuje po každém
+skenu, je jeden objekt JSON se stabilním, zdokumentovaným tvarem. Tato stránka je
+schéma. Popisuje strukturu, aby ji nástroj mohl parsovat, nevypisuje jednotlivé sondy ani
 za vás neinterpretuje žádný naměřený údaj.
 
 ## Nejvyšší úroveň: snapshot
@@ -127,7 +155,7 @@ Každá položka v `results` je sonda se svým verdiktem a každým naměřeným
 Když je `spec.sensitive` `true`, naměřené údaje sondy nesou hodnotu nesoucí identitu
 (sériové číslo, IMEI, MAC adresu, reklamní ID a podobně). Ve **sdílené nebo exportované**
 zprávě jsou tyto hodnoty a jejich detaily nahrazeny značkou začernění, aby zpráva vložená
-na veřejné místo neunikla osobní identifikátory; sonda, její verdikt a struktura jsou
+na veřejné místo neunikla osobní identifikátory, sonda, její verdikt a struktura jsou
 zachovány. Soubor `last_snapshot.json` **na zařízení**, čitelný jen aplikací nebo rootem,
 uchovává skutečné hodnoty.
 
@@ -143,4 +171,4 @@ Viz [AI agenti](cs-AI-AGENTS), jak soubor na zařízení získat.
 
 ---
 
-> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING)._
+> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány, viz [CONTRIBUTING.md](cs-CONTRIBUTING)._

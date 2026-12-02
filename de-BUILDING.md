@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](de-BUILDING) · [العربية](de-BUILDING) · [Čeština](de-BUILDING) · Deutsch · [Español](de-BUILDING) · [فارسی](de-BUILDING) · [Français](de-BUILDING) · [हिन्दी](de-BUILDING) · [Bahasa Indonesia](de-BUILDING) · [Italiano](de-BUILDING) · [日本語](de-BUILDING) · [한국어](de-BUILDING) · [Nederlands](de-BUILDING) · [Polski](de-BUILDING) · [Português](de-BUILDING) · [Русский](de-BUILDING) · [Svenska](de-BUILDING) · [ไทย](de-BUILDING) · [Türkçe](de-BUILDING) · [Українська](de-BUILDING) · [Tiếng Việt](de-BUILDING) · [中文](de-BUILDING)
+
+---
+
 # VD Infos bauen
 
 VD Infos ist ein Standard-Android-Gradle-Projekt: Kotlin und Jetpack Compose, mit einer
@@ -24,8 +52,8 @@ können es lokal reproduzieren.
 
 Dies erzeugt **zwei APKs**, eines pro Flavor:
 
-- **modern** (`SDK_35`) - die strikte moderne Sandbox, der zu verwendende Build.
-- **compat** (`SDK_27`) - ein älteres API-Ziel, nur für den direkten Vergleich.
+- **modern** (`SDK_35`), die strikte moderne Sandbox, der zu verwendende Build.
+- **compat** (`SDK_27`), ein älteres API-Ziel, nur für den direkten Vergleich.
 
 Die Ausgaben landen in:
 
@@ -51,7 +79,7 @@ Keystore bereit, um Ihre eigenen Builds zu signieren.
 ## Die zwei Flavors
 
 Die App liefert absichtlich zwei Flavors aus. Sie zielen auf unterschiedliche API-Ebenen
-und bauen aus derselben Quelle; nur das Ziel und einige wenige
+und bauen aus derselben Quelle, nur das Ziel und einige wenige
 abgesicherte Codepfade unterscheiden sich. Eine Änderung, die nativen Code oder einen
 flavor-spezifischen Pfad berührt, sollte in **beiden** Flavors gebaut und geprüft werden,
 nicht nur in dem, in dem Sie iterieren.
@@ -60,7 +88,7 @@ nicht nur in dem, in dem Sie iterieren.
 
 Die native Linse ist eine einzige, abhängigkeitsfreie C++-Übersetzungseinheit, die vom
 NDK als eine kleine `.so` gebaut wird, per Name über `RegisterNatives` gebunden. Sie wird
-als Teil des normalen Gradle-Builds kompiliert; es gibt keinen separaten Schritt. Sie
+als Teil des normalen Gradle-Builds kompiliert, es gibt keinen separaten Schritt. Sie
 wird bewusst winzig und einfach gehalten.
 
 ## Wo die Dinge liegen
@@ -79,4 +107,4 @@ berühren.
 
 ---
 
-> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen, siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

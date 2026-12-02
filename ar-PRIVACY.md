@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ar-PRIVACY) · العربية · [Čeština](ar-PRIVACY) · [Deutsch](ar-PRIVACY) · [Español](ar-PRIVACY) · [فارسی](ar-PRIVACY) · [Français](ar-PRIVACY) · [हिन्दी](ar-PRIVACY) · [Bahasa Indonesia](ar-PRIVACY) · [Italiano](ar-PRIVACY) · [日本語](ar-PRIVACY) · [한국어](ar-PRIVACY) · [Nederlands](ar-PRIVACY) · [Polski](ar-PRIVACY) · [Português](ar-PRIVACY) · [Русский](ar-PRIVACY) · [Svenska](ar-PRIVACY) · [ไทย](ar-PRIVACY) · [Türkçe](ar-PRIVACY) · [Українська](ar-PRIVACY) · [Tiếng Việt](ar-PRIVACY) · [中文](ar-PRIVACY)
+
+---
+
 # الخصوصية
 
 الخصوصية ليست ميزة في VD Infos. إنها الهدف كله. تبيّن هذه الصفحة بالضبط ما يفعله التطبيق
@@ -28,8 +56,8 @@
 
 ## الصادرات مُقنَّعة
 
-عندما تشارك تقريرًا أو تحفظه، تُصبح القيم الحاملة للهوية - الأرقام التسلسلية وIMEI وعناوين
-MAC ومعرّفات الإعلانات وما شابه - **مُقنَّعة** قبل كتابة التقرير، حتى لا يُسرِّب تقرير تلصقه
+عندما تشارك تقريرًا أو تحفظه، تُصبح القيم الحاملة للهوية, الأرقام التسلسلية وIMEI وعناوين
+MAC ومعرّفات الإعلانات وما شابه, **مُقنَّعة** قبل كتابة التقرير، حتى لا يُسرِّب تقرير تلصقه
 في موضوع عام معرّفاتك الخاصة. وتُحفظ الأحكام والبنية؛ ولا تُحجَب إلا القيم الحساسة. النسخة
 الخاصة على الجهاز تحتفظ بالقيم الحقيقية لاستخدامك الخاص.
 

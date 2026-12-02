@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](id-SECURITY) · [العربية](id-SECURITY) · [Čeština](id-SECURITY) · [Deutsch](id-SECURITY) · [Español](id-SECURITY) · [فارسی](id-SECURITY) · [Français](id-SECURITY) · [हिन्दी](id-SECURITY) · Bahasa Indonesia · [Italiano](id-SECURITY) · [日本語](id-SECURITY) · [한국어](id-SECURITY) · [Nederlands](id-SECURITY) · [Polski](id-SECURITY) · [Português](id-SECURITY) · [Русский](id-SECURITY) · [Svenska](id-SECURITY) · [ไทย](id-SECURITY) · [Türkçe](id-SECURITY) · [Українська](id-SECURITY) · [Tiếng Việt](id-SECURITY) · [中文](id-SECURITY)
+
+---
+
 # Kebijakan keamanan
 
 VD Infos adalah alat privasi yang membaca keadaan perangkat yang sensitif, jadi laporan
@@ -13,7 +41,7 @@ Mohon laporkan masalah keamanan **secara privat**, bukan di isu publik:
 
 - Kirim e-mail ke **vd.priv8@pm.me**.
 - Deskripsikan masalahnya, versi yang terpengaruh, dan cara mereproduksinya.
-- Jika menyangkut paparan data, deskripsikan kelas masalahnya; Anda tidak perlu melampirkan
+- Jika menyangkut paparan data, deskripsikan kelas masalahnya, Anda tidak perlu melampirkan
   exploit yang berfungsi.
 
 Anda akan mendapat tanggapan secepat mungkin. Mohon berikan jendela yang wajar untuk memperbaiki
@@ -33,7 +61,7 @@ Karena apa yang dijanjikan VD Infos, hal-hal ini sangat penting:
 ## Apa yang bukan masalah keamanan
 
 - Sebuah pembacaan yang tampak "salah" tetapi merupakan nilai jujur yang dikembalikan sebuah metode. VD Infos
-  melaporkan apa yang dikatakan setiap metode; membaca perbandingan adalah milik Anda untuk dilakukan. Lihat
+  melaporkan apa yang dikatakan setiap metode, membaca perbandingan adalah milik Anda untuk dilakukan. Lihat
   [panduan pengguna](id-USER-GUIDE).
 - Sebuah pembacaan yang ditandai tidak tersedia. Itu berarti sebuah metode tidak dapat membaca nilai itu pada
   perangkat Anda, yang itu sendiri adalah bagian dari perbandingan.
@@ -47,4 +75,4 @@ sebelum melaporkan.
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan, lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

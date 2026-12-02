@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](es-SECURITY) · [العربية](es-SECURITY) · [Čeština](es-SECURITY) · [Deutsch](es-SECURITY) · Español · [فارسی](es-SECURITY) · [Français](es-SECURITY) · [हिन्दी](es-SECURITY) · [Bahasa Indonesia](es-SECURITY) · [Italiano](es-SECURITY) · [日本語](es-SECURITY) · [한국어](es-SECURITY) · [Nederlands](es-SECURITY) · [Polski](es-SECURITY) · [Português](es-SECURITY) · [Русский](es-SECURITY) · [Svenska](es-SECURITY) · [ไทย](es-SECURITY) · [Türkçe](es-SECURITY) · [Українська](es-SECURITY) · [Tiếng Việt](es-SECURITY) · [中文](es-SECURITY)
+
+---
+
 # Política de seguridad
 
 VD Infos es una herramienta de privacidad que lee estado sensible del dispositivo, así que los reportes de seguridad se
@@ -13,7 +41,7 @@ Por favor reporta los problemas de seguridad **de forma privada**, no en una inc
 
 - Correo electrónico **vd.priv8@pm.me**.
 - Describe el problema, la versión afectada, y cómo reproducirlo.
-- Si concierne a una exposición de datos, describe la clase de problema; no necesitas adjuntar
+- Si concierne a una exposición de datos, describe la clase de problema, no necesitas adjuntar
   un exploit funcional.
 
 Obtendrás una respuesta tan pronto como sea posible. Por favor concede una ventana razonable para arreglar el
@@ -33,7 +61,7 @@ Por lo que VD Infos promete, estos son especialmente importantes:
 ## Qué no es un problema de seguridad
 
 - Una lectura que parece "incorrecta" pero es el valor honesto que devolvió un método. VD Infos
-  reporta lo que dijo cada método; leer la comparación es tuyo para hacerlo. Consulta la
+  reporta lo que dijo cada método, leer la comparación es tuyo para hacerlo. Consulta la
   [guía de usuario](es-USER-GUIDE).
 - Una lectura marcada como no disponible. Eso significa que un método no pudo leer ese valor en tu
   dispositivo, lo cual es en sí mismo parte de la comparación.
@@ -47,4 +75,4 @@ antes de reportar.
 
 ---
 
-> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING)._
+> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas, consulta [CONTRIBUTING.md](es-CONTRIBUTING)._

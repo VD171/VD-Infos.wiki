@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ko-BUILDING) · [العربية](ko-BUILDING) · [Čeština](ko-BUILDING) · [Deutsch](ko-BUILDING) · [Español](ko-BUILDING) · [فارسی](ko-BUILDING) · [Français](ko-BUILDING) · [हिन्दी](ko-BUILDING) · [Bahasa Indonesia](ko-BUILDING) · [Italiano](ko-BUILDING) · [日本語](ko-BUILDING) · 한국어 · [Nederlands](ko-BUILDING) · [Polski](ko-BUILDING) · [Português](ko-BUILDING) · [Русский](ko-BUILDING) · [Svenska](ko-BUILDING) · [ไทย](ko-BUILDING) · [Türkçe](ko-BUILDING) · [Українська](ko-BUILDING) · [Tiếng Việt](ko-BUILDING) · [中文](ko-BUILDING)
+
+---
+
 # VD Infos 빌드하기
 
 VD Infos는 표준 Android Gradle 프로젝트입니다. Kotlin과 Jetpack Compose에, NDK를 통해 빌드되는
@@ -23,8 +51,8 @@ VD Infos는 표준 Android Gradle 프로젝트입니다. Kotlin과 Jetpack Compo
 
 이것은 플레이버마다 하나씩, **두 개의 APK** 를 생성합니다.
 
-- **modern** (`SDK_35`) - 엄격한 현대 샌드박스, 사용할 빌드.
-- **compat** (`SDK_27`) - 더 오래된 API 타겟, 나란히 비교하는 용도로만.
+- **modern** (`SDK_35`), 엄격한 현대 샌드박스, 사용할 빌드.
+- **compat** (`SDK_27`), 더 오래된 API 타겟, 나란히 비교하는 용도로만.
 
 출력은 다음 위치에 생성됩니다.
 

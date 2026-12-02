@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](tr-ARCHITECTURE) · [العربية](tr-ARCHITECTURE) · [Čeština](tr-ARCHITECTURE) · [Deutsch](tr-ARCHITECTURE) · [Español](tr-ARCHITECTURE) · [فارسی](tr-ARCHITECTURE) · [Français](tr-ARCHITECTURE) · [हिन्दी](tr-ARCHITECTURE) · [Bahasa Indonesia](tr-ARCHITECTURE) · [Italiano](tr-ARCHITECTURE) · [日本語](tr-ARCHITECTURE) · [한국어](tr-ARCHITECTURE) · [Nederlands](tr-ARCHITECTURE) · [Polski](tr-ARCHITECTURE) · [Português](tr-ARCHITECTURE) · [Русский](tr-ARCHITECTURE) · [Svenska](tr-ARCHITECTURE) · [ไทย](tr-ARCHITECTURE) · Türkçe · [Українська](tr-ARCHITECTURE) · [Tiếng Việt](tr-ARCHITECTURE) · [中文](tr-ARCHITECTURE)
+
+---
+
 # Mimari
 
 Bu, VD Infos'un nasıl bir araya getirildiğine dair üst düzey bir haritadır. Uygulamanın biçimini
@@ -11,7 +39,7 @@ koymaktır ve onları okumak, kendi cihazınızda yapmanız içindir.
 ## Tasarım hedefleri
 
 - **Bir değer, her metot.** Her bilgi parçası için, onu okuyabilen her metot aracılığıyla okuyun ve
-  okumaları dizin. Bir hata ayıklayıcı kanıt yüzeye çıkarır; hüküm vermez.
+  okumaları dizin. Bir hata ayıklayıcı kanıt yüzeye çıkarır, hüküm vermez.
 - **Cihazda ve sessiz.** Ağ yok, hesap yok, arka plan işi yok. Uygulama yalnızca açıkken çalışır.
 - **Makineler tarafından okunabilir.** Tüm sonuç makine tarafından okunabilir tek bir belgedir,
   böylece bir araç bir kişinin gördüğü resmin aynısını elde eder. Bkz. [Yapay zeka ajanları](tr-AI-AGENTS).
@@ -54,7 +82,7 @@ cpp/            native_probes.cpp: the native lens, dependency-free
 ## Rapor
 
 Her tarama bir `Snapshot` üretir: alındığı zaman, uygulama sürümü ve prob başına bir tane olmak üzere
-bir sonuç listesi; her biri her mercekten gelen okumalarla ve bunların nasıl ilişkili olduğuna dair bir
+bir sonuç listesi, her biri her mercekten gelen okumalarla ve bunların nasıl ilişkili olduğuna dair bir
 hükümle birlikte. Uygulama bunu her taramadan sonra özel depolamaya kalıcı hale getirir ve aynı veriyi
 dışa aktarabilir. Yapı [dışa aktarma biçimi](tr-EXPORT-FORMAT) olarak belgelenmiştir.
 
@@ -75,4 +103,4 @@ olarak bulunur. Bir hedef eklemek veya kaldırmak bir satırı düzenlemektir. B
 
 ---
 
-> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır, bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](cs-CONTRIBUTING) · [العربية](cs-CONTRIBUTING) · Čeština · [Deutsch](cs-CONTRIBUTING) · [Español](cs-CONTRIBUTING) · [فارسی](cs-CONTRIBUTING) · [Français](cs-CONTRIBUTING) · [हिन्दी](cs-CONTRIBUTING) · [Bahasa Indonesia](cs-CONTRIBUTING) · [Italiano](cs-CONTRIBUTING) · [日本語](cs-CONTRIBUTING) · [한국어](cs-CONTRIBUTING) · [Nederlands](cs-CONTRIBUTING) · [Polski](cs-CONTRIBUTING) · [Português](cs-CONTRIBUTING) · [Русский](cs-CONTRIBUTING) · [Svenska](cs-CONTRIBUTING) · [ไทย](cs-CONTRIBUTING) · [Türkçe](cs-CONTRIBUTING) · [Українська](cs-CONTRIBUTING) · [Tiếng Việt](cs-CONTRIBUTING) · [中文](cs-CONTRIBUTING)
+
+---
+
 # Přispívání
 
 Děkujeme za váš zájem o VD Infos. Příspěvky jsou vítány: seznamy detekce, překlady,
@@ -13,16 +41,16 @@ Většina toho, co aplikace hledá, žije jako **seznamy prostého textu** pod
 `VDInfos/app/src/main/assets/data/`, ne jako kód. Přidání nebo odebrání cíle je úprava
 jednoho řádku a otevření pull requestu:
 
-- `*_apps.txt` - jeden název balíčku na řádek.
-- `props.txt` - katalog systémových vlastností, `CATEGORY<tab>key`.
-- `spoof_keys.txt` - matice nastavení, `key:TYPE`.
-- `known_certs.txt` - katalog podpisových certifikátů, `SHA-256<tab>owner` (úplný hash,
+- `*_apps.txt`, jeden název balíčku na řádek.
+- `props.txt`, katalog systémových vlastností, `CATEGORY<tab>key`.
+- `spoof_keys.txt`, matice nastavení, `key:TYPE`.
+- `known_certs.txt`, katalog podpisových certifikátů, `SHA-256<tab>owner` (úplný hash,
   získaný z reálného APK pomocí `apksigner verify --print-certs`).
-- ostatní soubory `.txt` - jeden záznam na řádek (fragmenty názvů jaderných modulů, názvy
+- ostatní soubory `.txt`, jeden záznam na řádek (fragmenty názvů jaderných modulů, názvy
   souborů a tak dále).
 
 `#` zahajuje komentář a prázdné řádky se ignorují. Některé soubory zabalují na řádek pár
-polí oddělených mezerami nebo tabulátory, nebo volitelné značky; zachovejte tvar řádků,
+polí oddělených mezerami nebo tabulátory, nebo volitelné značky, zachovejte tvar řádků,
 které už v souboru jsou.
 
 ## Základní pravidla
@@ -51,7 +79,7 @@ přesně pro tohle.
 ## Kód
 
 - Build release, nikdy debug. Testujte na reálném zařízení. Viz [Sestavení](cs-BUILDING).
-- Nedávejte komentáře do kódu; názvy vysvětlují záměr. Jediná hlavička je licenční banner
+- Nedávejte komentáře do kódu, názvy vysvětlují záměr. Jediná hlavička je licenční banner
   na začátku každého zdrojového souboru.
 - Odpovídejte stávajícímu stylu a držte změny zaměřené.
 
@@ -64,4 +92,4 @@ Příspěvkem souhlasíte s tím, že váš příspěvek je licencován pod proj
 
 ---
 
-> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING)._
+> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány, viz [CONTRIBUTING.md](cs-CONTRIBUTING)._

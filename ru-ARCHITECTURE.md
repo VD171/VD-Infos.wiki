@@ -2,26 +2,54 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ru-ARCHITECTURE) · [العربية](ru-ARCHITECTURE) · [Čeština](ru-ARCHITECTURE) · [Deutsch](ru-ARCHITECTURE) · [Español](ru-ARCHITECTURE) · [فارسی](ru-ARCHITECTURE) · [Français](ru-ARCHITECTURE) · [हिन्दी](ru-ARCHITECTURE) · [Bahasa Indonesia](ru-ARCHITECTURE) · [Italiano](ru-ARCHITECTURE) · [日本語](ru-ARCHITECTURE) · [한국어](ru-ARCHITECTURE) · [Nederlands](ru-ARCHITECTURE) · [Polski](ru-ARCHITECTURE) · [Português](ru-ARCHITECTURE) · Русский · [Svenska](ru-ARCHITECTURE) · [ไทย](ru-ARCHITECTURE) · [Türkçe](ru-ARCHITECTURE) · [Українська](ru-ARCHITECTURE) · [Tiếng Việt](ru-ARCHITECTURE) · [中文](ru-ARCHITECTURE)
+
+---
+
 # Архитектура
 
 Это высокоуровневая карта того, как устроен VD Infos. Она описывает форму
-приложения, а не каталог того, что он читает: смысл отладчика методов - положить каждое
+приложения, а не каталог того, что он читает: смысл отладчика методов, положить каждое
 показание перед вами, а читать их вам самим на собственном устройстве.
 
 ## Цели проектирования
 
 - **Одно значение, каждый метод.** Для каждого фрагмента информации читать его через каждый
-  метод, способный его прочитать, и выстраивать показания в ряд. Отладчик выносит улики на поверхность; он
+  метод, способный его прочитать, и выстраивать показания в ряд. Отладчик выносит улики на поверхность, он
   не выносит суждений.
 - **На устройстве и тихо.** Без сети, без аккаунта, без фоновой работы. Приложение работает
   только пока оно открыто.
-- **Читаемо машинами.** Весь результат - это один машиночитаемый документ, так что
+- **Читаемо машинами.** Весь результат, это один машиночитаемый документ, так что
   инструмент получает ту же картину, что и человек. Смотрите [ИИ-агенты](ru-AI-AGENTS).
 - **Маленькое там, где это важно.** Нативный компонент намеренно держится крошечным и простым.
 
 ## Линзы
 
-*Линза* - это один способ прочитать значение. Одно и то же значение читается через несколько, чтобы
+*Линза*, это один способ прочитать значение. Одно и то же значение читается через несколько, чтобы
 их можно было сравнить:
 
 | Линза | Что это |
@@ -32,7 +60,7 @@
 | **Shell via JNI** | Та же команда, порождённая из нативного кода. |
 | **TEE / Attestation** | Аппаратно обеспеченная аттестация ключа, где она применима. |
 
-Выстраивание линз в ряд - это вся идея: приложение показывает, где чтения совпадают,
+Выстраивание линз в ряд, это вся идея: приложение показывает, где чтения совпадают,
 а где различаются. Что означает различие для данного значения, на данном устройстве,
 вам читать самим.
 
@@ -64,7 +92,7 @@ cpp/            native_probes.cpp: the native lens, dependency-free
 ## Расширение
 
 Большая часть того, что приложение ищет, живёт как **списки обычного текста** под
-`assets/data/`, а не как код. Добавить или удалить цель - это отредактировать одну строку. Смотрите
+`assets/data/`, а не как код. Добавить или удалить цель, это отредактировать одну строку. Смотрите
 [Участие](ru-CONTRIBUTING).
 
 ## Чего VD Infos никогда не делает
@@ -79,4 +107,4 @@ cpp/            native_probes.cpp: the native lens, dependency-free
 
 ---
 
-> _Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются; см. [CONTRIBUTING.md](ru-CONTRIBUTING)._
+> _Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются, см. [CONTRIBUTING.md](ru-CONTRIBUTING)._

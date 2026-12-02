@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](fr-ARCHITECTURE) · [العربية](fr-ARCHITECTURE) · [Čeština](fr-ARCHITECTURE) · [Deutsch](fr-ARCHITECTURE) · [Español](fr-ARCHITECTURE) · [فارسی](fr-ARCHITECTURE) · Français · [हिन्दी](fr-ARCHITECTURE) · [Bahasa Indonesia](fr-ARCHITECTURE) · [Italiano](fr-ARCHITECTURE) · [日本語](fr-ARCHITECTURE) · [한국어](fr-ARCHITECTURE) · [Nederlands](fr-ARCHITECTURE) · [Polski](fr-ARCHITECTURE) · [Português](fr-ARCHITECTURE) · [Русский](fr-ARCHITECTURE) · [Svenska](fr-ARCHITECTURE) · [ไทย](fr-ARCHITECTURE) · [Türkçe](fr-ARCHITECTURE) · [Українська](fr-ARCHITECTURE) · [Tiếng Việt](fr-ARCHITECTURE) · [中文](fr-ARCHITECTURE)
+
+---
+
 # Architecture
 
 Ceci est une carte de haut niveau de la façon dont VD Infos est assemblé. Elle décrit la forme de
@@ -11,7 +39,7 @@ lecture devant vous, et les lire est à vous de le faire sur votre propre appare
 ## Objectifs de conception
 
 - **Une valeur, chaque méthode.** Pour chaque élément d'information, lisez-le à travers chaque
-  méthode capable de le lire et alignez les lectures. Un débogueur fait remonter la preuve ; il
+  méthode capable de le lire et alignez les lectures. Un débogueur fait remonter la preuve, il
   ne porte pas de jugement.
 - **Sur l'appareil et discret.** Pas de réseau, pas de compte, pas de travail en arrière-plan. L'application s'exécute
   seulement pendant qu'elle est ouverte.
@@ -79,4 +107,4 @@ L'essentiel de ce que l'application recherche vit sous forme de **listes de text
 
 ---
 
-> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues, voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-CODE_OF_CONDUCT) · [العربية](vi-CODE_OF_CONDUCT) · [Čeština](vi-CODE_OF_CONDUCT) · [Deutsch](vi-CODE_OF_CONDUCT) · [Español](vi-CODE_OF_CONDUCT) · [فارسی](vi-CODE_OF_CONDUCT) · [Français](vi-CODE_OF_CONDUCT) · [हिन्दी](vi-CODE_OF_CONDUCT) · [Bahasa Indonesia](vi-CODE_OF_CONDUCT) · [Italiano](vi-CODE_OF_CONDUCT) · [日本語](vi-CODE_OF_CONDUCT) · [한국어](vi-CODE_OF_CONDUCT) · [Nederlands](vi-CODE_OF_CONDUCT) · [Polski](vi-CODE_OF_CONDUCT) · [Português](vi-CODE_OF_CONDUCT) · [Русский](vi-CODE_OF_CONDUCT) · [Svenska](vi-CODE_OF_CONDUCT) · [ไทย](vi-CODE_OF_CONDUCT) · [Türkçe](vi-CODE_OF_CONDUCT) · [Українська](vi-CODE_OF_CONDUCT) · Tiếng Việt · [中文](vi-CODE_OF_CONDUCT)
+
+---
+
 # Quy tắc ứng xử
 
 ## Cam kết của chúng tôi
@@ -9,7 +37,7 @@
 Chúng tôi, với tư cách là thành viên, người đóng góp và người bảo trì, cam kết làm cho việc tham gia
 vào cộng đồng VD Infos trở thành một trải nghiệm không có quấy rối cho mọi người, bất kể tuổi tác,
 kích thước cơ thể, khuyết tật hữu hình hay vô hình, sắc tộc, đặc điểm giới tính, bản dạng và biểu đạt
-giới, mức độ kinh nghiệm, học vấn, địa vị kinh tế - xã hội, quốc tịch, ngoại hình cá nhân, chủng tộc,
+giới, mức độ kinh nghiệm, học vấn, địa vị kinh tế, xã hội, quốc tịch, ngoại hình cá nhân, chủng tộc,
 tôn giáo, hay bản dạng và xu hướng tính dục.
 
 ## Tiêu chuẩn của chúng tôi
@@ -44,4 +72,4 @@ phiên bản 2.1.
 
 ---
 
-> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến, xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

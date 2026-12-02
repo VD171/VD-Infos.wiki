@@ -2,11 +2,39 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ru-EXPORT-FORMAT) · [العربية](ru-EXPORT-FORMAT) · [Čeština](ru-EXPORT-FORMAT) · [Deutsch](ru-EXPORT-FORMAT) · [Español](ru-EXPORT-FORMAT) · [فارسی](ru-EXPORT-FORMAT) · [Français](ru-EXPORT-FORMAT) · [हिन्दी](ru-EXPORT-FORMAT) · [Bahasa Indonesia](ru-EXPORT-FORMAT) · [Italiano](ru-EXPORT-FORMAT) · [日本語](ru-EXPORT-FORMAT) · [한국어](ru-EXPORT-FORMAT) · [Nederlands](ru-EXPORT-FORMAT) · [Polski](ru-EXPORT-FORMAT) · [Português](ru-EXPORT-FORMAT) · Русский · [Svenska](ru-EXPORT-FORMAT) · [ไทย](ru-EXPORT-FORMAT) · [Türkçe](ru-EXPORT-FORMAT) · [Українська](ru-EXPORT-FORMAT) · [Tiếng Việt](ru-EXPORT-FORMAT) · [中文](ru-EXPORT-FORMAT)
+
+---
+
 # Формат экспорта
 
-Отчёт, который VD Infos экспортирует - и `last_snapshot.json`, который он пишет после каждого сканирования -
-это один JSON-объект со стабильной, задокументированной формой. Эта страница - схема. Она
-описывает структуру, чтобы инструмент мог её разобрать; она не перечисляет отдельные зонды
+Отчёт, который VD Infos экспортирует, и `last_snapshot.json`, который он пишет после каждого сканирования,
+это один JSON-объект со стабильной, задокументированной формой. Эта страница, схема. Она
+описывает структуру, чтобы инструмент мог её разобрать, она не перечисляет отдельные зонды
 и не истолковывает за вас ни одно показание.
 
 ## Верхний уровень: снимок
@@ -27,7 +55,7 @@
 
 ## Результат
 
-Каждая запись в `results` - это зонд с его вердиктом и каждым показанием линзы.
+Каждая запись в `results`, это зонд с его вердиктом и каждым показанием линзы.
 
 ```json
 {
@@ -127,14 +155,14 @@
 Когда `spec.sensitive` равно `true`, показания зонда несут значение, несущее идентичность
 (серийный номер, IMEI, MAC-адрес, рекламный идентификатор и тому подобное). В **отправленном или экспортированном**
 отчёте эти значения, и их детали, заменяются маркером редактирования, чтобы
-отчёт, вставленный в публичное место, не раскрыл персональные идентификаторы; зонд, его
+отчёт, вставленный в публичное место, не раскрыл персональные идентификаторы, зонд, его
 вердикт и структура сохраняются. Файл `last_snapshot.json` **на устройстве**,
 читаемый только приложением или root, хранит реальные значения.
 
 ## Как его читать
 
 Минимальный разбор: итерируйте по `results`, читайте каждый `verdict`, а для полной картины выстраивайте
-`values` по их `lens`. Форма выше стабильна между релизами; разбирайте по этим
+`values` по их `lens`. Форма выше стабильна между релизами, разбирайте по этим
 именам полей, а не по позициям на экране.
 
 Смотрите [ИИ-агенты](ru-AI-AGENTS) о том, как получить файл на устройстве.
@@ -143,4 +171,4 @@
 
 ---
 
-> _Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются; см. [CONTRIBUTING.md](ru-CONTRIBUTING)._
+> _Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются, см. [CONTRIBUTING.md](ru-CONTRIBUTING)._

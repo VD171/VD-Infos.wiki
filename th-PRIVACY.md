@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](th-PRIVACY) · [العربية](th-PRIVACY) · [Čeština](th-PRIVACY) · [Deutsch](th-PRIVACY) · [Español](th-PRIVACY) · [فارسی](th-PRIVACY) · [Français](th-PRIVACY) · [हिन्दी](th-PRIVACY) · [Bahasa Indonesia](th-PRIVACY) · [Italiano](th-PRIVACY) · [日本語](th-PRIVACY) · [한국어](th-PRIVACY) · [Nederlands](th-PRIVACY) · [Polski](th-PRIVACY) · [Português](th-PRIVACY) · [Русский](th-PRIVACY) · [Svenska](th-PRIVACY) · ไทย · [Türkçe](th-PRIVACY) · [Українська](th-PRIVACY) · [Tiếng Việt](th-PRIVACY) · [中文](th-PRIVACY)
+
+---
+
 # ความเป็นส่วนตัว
 
 ความเป็นส่วนตัวไม่ใช่คุณสมบัติหนึ่งของ VD Infos มันคือประเด็นทั้งหมด หน้านี้ระบุอย่างแม่นยำว่าแอปทำอะไรและไม่ทำอะไรกับข้อมูลของคุณ
@@ -25,7 +53,7 @@
 
 ## การส่งออกถูกปิดบัง
 
-เมื่อคุณแชร์หรือบันทึกรายงาน ค่าที่บ่งบอกตัวตน - หมายเลขซีเรียล, IMEI, ที่อยู่ MAC, รหัสโฆษณา และอื่น ๆ ทำนองนั้น -
+เมื่อคุณแชร์หรือบันทึกรายงาน ค่าที่บ่งบอกตัวตน, หมายเลขซีเรียล, IMEI, ที่อยู่ MAC, รหัสโฆษณา และอื่น ๆ ทำนองนั้น,
 จะถูก **ปิดบัง** ก่อนที่รายงานจะถูกเขียน เพื่อให้รายงานที่คุณวางลงในเธรดสาธารณะไม่รั่วไหลตัวระบุของคุณเอง
 คำตัดสินและโครงสร้างจะถูกเก็บรักษาไว้ มีเพียงค่าที่ละเอียดอ่อนเท่านั้นที่ถูกปิดบัง สำเนาส่วนตัวบนอุปกรณ์จะเก็บค่าจริงไว้สำหรับการใช้งานของคุณเอง
 

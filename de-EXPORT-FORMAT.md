@@ -2,11 +2,39 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](de-EXPORT-FORMAT) · [العربية](de-EXPORT-FORMAT) · [Čeština](de-EXPORT-FORMAT) · Deutsch · [Español](de-EXPORT-FORMAT) · [فارسی](de-EXPORT-FORMAT) · [Français](de-EXPORT-FORMAT) · [हिन्दी](de-EXPORT-FORMAT) · [Bahasa Indonesia](de-EXPORT-FORMAT) · [Italiano](de-EXPORT-FORMAT) · [日本語](de-EXPORT-FORMAT) · [한국어](de-EXPORT-FORMAT) · [Nederlands](de-EXPORT-FORMAT) · [Polski](de-EXPORT-FORMAT) · [Português](de-EXPORT-FORMAT) · [Русский](de-EXPORT-FORMAT) · [Svenska](de-EXPORT-FORMAT) · [ไทย](de-EXPORT-FORMAT) · [Türkçe](de-EXPORT-FORMAT) · [Українська](de-EXPORT-FORMAT) · [Tiếng Việt](de-EXPORT-FORMAT) · [中文](de-EXPORT-FORMAT)
+
+---
+
 # Exportformat
 
-Der Bericht, den VD Infos exportiert - und die `last_snapshot.json`, die es nach jedem
-Scan schreibt - ist ein JSON-Objekt mit einer stabilen, dokumentierten Form. Diese Seite
-ist das Schema. Sie beschreibt die Struktur, damit ein Werkzeug sie parsen kann; sie
+Der Bericht, den VD Infos exportiert, und die `last_snapshot.json`, die es nach jedem
+Scan schreibt, ist ein JSON-Objekt mit einer stabilen, dokumentierten Form. Diese Seite
+ist das Schema. Sie beschreibt die Struktur, damit ein Werkzeug sie parsen kann, sie
 listet nicht die einzelnen Sonden auf und deutet keinen Messwert für Sie.
 
 ## Oberste Ebene: der Snapshot
@@ -128,7 +156,7 @@ Wenn `spec.sensitive` `true` ist, tragen die Messwerte der Sonde einen
 identitätstragenden Wert (eine Seriennummer, IMEI, MAC-Adresse, Werbe-ID und
 dergleichen). Im **geteilten oder exportierten** Bericht werden diese Werte und ihre
 Details durch einen Schwärzungsmarker ersetzt, damit ein an einen öffentlichen Ort
-eingefügter Bericht keine persönlichen Kennungen preisgibt; die Sonde, ihr Urteil und
+eingefügter Bericht keine persönlichen Kennungen preisgibt, die Sonde, ihr Urteil und
 die Struktur bleiben erhalten. Die `last_snapshot.json` **auf dem Gerät**, lesbar nur von
 der App oder von root, behält die echten Werte.
 
@@ -136,7 +164,7 @@ der App oder von root, behält die echten Werte.
 
 Ein minimaler Parse: iterieren Sie über `results`, lesen Sie jedes `verdict`, und reihen
 Sie für ein vollständiges Bild die `values` nach ihrer `lens` auf. Die obige Form ist
-über Veröffentlichungen hinweg stabil; parsen Sie gegen diese Feldnamen statt gegen
+über Veröffentlichungen hinweg stabil, parsen Sie gegen diese Feldnamen statt gegen
 Bildschirmpositionen.
 
 Siehe [KI-Agenten](de-AI-AGENTS) für den Erhalt der Datei auf dem Gerät.
@@ -145,4 +173,4 @@ Siehe [KI-Agenten](de-AI-AGENTS) für den Erhalt der Datei auf dem Gerät.
 
 ---
 
-> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen, siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

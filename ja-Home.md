@@ -4,7 +4,7 @@
 
 # VD Infos
 
-  VD INFOS: device method debugger: read every device info by every method, then compare.
+  ======================================================================
 
 ## ドキュメント
 

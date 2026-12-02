@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](pl-ARCHITECTURE) · [العربية](pl-ARCHITECTURE) · [Čeština](pl-ARCHITECTURE) · [Deutsch](pl-ARCHITECTURE) · [Español](pl-ARCHITECTURE) · [فارسی](pl-ARCHITECTURE) · [Français](pl-ARCHITECTURE) · [हिन्दी](pl-ARCHITECTURE) · [Bahasa Indonesia](pl-ARCHITECTURE) · [Italiano](pl-ARCHITECTURE) · [日本語](pl-ARCHITECTURE) · [한국어](pl-ARCHITECTURE) · [Nederlands](pl-ARCHITECTURE) · Polski · [Português](pl-ARCHITECTURE) · [Русский](pl-ARCHITECTURE) · [Svenska](pl-ARCHITECTURE) · [ไทย](pl-ARCHITECTURE) · [Türkçe](pl-ARCHITECTURE) · [Українська](pl-ARCHITECTURE) · [Tiếng Việt](pl-ARCHITECTURE) · [中文](pl-ARCHITECTURE)
+
+---
+
 # Architektura
 
 To jest wysokopoziomowa mapa tego, jak VD Infos jest zbudowany. Opisuje kształt
@@ -11,7 +39,7 @@ odczytu przed tobą, a ich odczytanie masz wykonać sam na własnym urządzeniu.
 ## Cele projektowe
 
 - **Jedna wartość, każda metoda.** Dla każdej informacji odczytaj ją przez każdą
-  metodę, która potrafi ją odczytać, i ustaw odczyty obok siebie. Debugger wydobywa dowody; nie
+  metodę, która potrafi ją odczytać, i ustaw odczyty obok siebie. Debugger wydobywa dowody, nie
   wydaje osądu.
 - **Na urządzeniu i cicho.** Bez sieci, bez konta, bez pracy w tle. Aplikacja działa
   tylko wtedy, gdy jest otwarta.
@@ -79,4 +107,4 @@ Większość tego, czego aplikacja szuka, mieści się jako **listy zwykłego te
 
 ---
 
-> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane, zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._

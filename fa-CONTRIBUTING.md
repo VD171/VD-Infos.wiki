@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](fa-CONTRIBUTING) · [العربية](fa-CONTRIBUTING) · [Čeština](fa-CONTRIBUTING) · [Deutsch](fa-CONTRIBUTING) · [Español](fa-CONTRIBUTING) · فارسی · [Français](fa-CONTRIBUTING) · [हिन्दी](fa-CONTRIBUTING) · [Bahasa Indonesia](fa-CONTRIBUTING) · [Italiano](fa-CONTRIBUTING) · [日本語](fa-CONTRIBUTING) · [한국어](fa-CONTRIBUTING) · [Nederlands](fa-CONTRIBUTING) · [Polski](fa-CONTRIBUTING) · [Português](fa-CONTRIBUTING) · [Русский](fa-CONTRIBUTING) · [Svenska](fa-CONTRIBUTING) · [ไทย](fa-CONTRIBUTING) · [Türkçe](fa-CONTRIBUTING) · [Українська](fa-CONTRIBUTING) · [Tiếng Việt](fa-CONTRIBUTING) · [中文](fa-CONTRIBUTING)
+
+---
+
 # مشارکت
 
 از علاقه‌تان به VD Infos سپاسگزاریم. مشارکت‌ها خوش‌آمدند: فهرست‌های تشخیص،
@@ -13,12 +41,12 @@
 `VDInfos/app/src/main/assets/data/` زندگی می‌کند، نه به‌صورت کد. افزودن یا برداشتن یک هدف ویرایش
 یک خط و گشودن یک pull request است:
 
-- `*_apps.txt` - یک نام بسته در هر خط.
-- `props.txt` - کاتالوگ ویژگی‌های سیستم، `CATEGORY<tab>key`.
-- `spoof_keys.txt` - ماتریس تنظیمات، `key:TYPE`.
-- `known_certs.txt` - کاتالوگ گواهی‌های امضا، `SHA-256<tab>owner` (هشِ
+- `*_apps.txt`, یک نام بسته در هر خط.
+- `props.txt`, کاتالوگ ویژگی‌های سیستم، `CATEGORY<tab>key`.
+- `spoof_keys.txt`, ماتریس تنظیمات، `key:TYPE`.
+- `known_certs.txt`, کاتالوگ گواهی‌های امضا، `SHA-256<tab>owner` (هشِ
   کامل، گرفته‌شده از یک APK واقعی با `apksigner verify --print-certs`).
-- دیگر فایل‌های `.txt` - یک ورودی در هر خط (پاره‌های نام ماژول‌های هسته، نام‌های فایل،
+- دیگر فایل‌های `.txt`, یک ورودی در هر خط (پاره‌های نام ماژول‌های هسته، نام‌های فایل،
   و به همین ترتیب).
 
 یک `#` یک توضیح را آغاز می‌کند و خط‌های خالی نادیده گرفته می‌شوند. برخی فایل‌ها چند فیلد جدا‌شده با فاصله یا

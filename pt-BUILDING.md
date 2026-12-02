@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](pt-BUILDING) · [العربية](pt-BUILDING) · [Čeština](pt-BUILDING) · [Deutsch](pt-BUILDING) · [Español](pt-BUILDING) · [فارسی](pt-BUILDING) · [Français](pt-BUILDING) · [हिन्दी](pt-BUILDING) · [Bahasa Indonesia](pt-BUILDING) · [Italiano](pt-BUILDING) · [日本語](pt-BUILDING) · [한국어](pt-BUILDING) · [Nederlands](pt-BUILDING) · [Polski](pt-BUILDING) · Português · [Русский](pt-BUILDING) · [Svenska](pt-BUILDING) · [ไทย](pt-BUILDING) · [Türkçe](pt-BUILDING) · [Українська](pt-BUILDING) · [Tiếng Việt](pt-BUILDING) · [中文](pt-BUILDING)
+
+---
+
 # Construindo o VD Infos
 
 O VD Infos é um projeto Android Gradle padrão: Kotlin e Jetpack Compose, com uma pequena
@@ -24,8 +52,8 @@ localmente.
 
 Isso produz **dois APKs**, um por flavor:
 
-- **modern** (`SDK_35`) - o sandbox moderno estrito, a build a usar.
-- **compat** (`SDK_27`) - um alvo de API mais antigo, apenas para comparação lado a lado.
+- **modern** (`SDK_35`), o sandbox moderno estrito, a build a usar.
+- **compat** (`SDK_27`), um alvo de API mais antigo, apenas para comparação lado a lado.
 
 As saídas aterrissam em:
 
@@ -50,7 +78,7 @@ o APK sai sem assinatura. Forneça seu próprio keystore para assinar suas próp
 ## Os dois flavors
 
 O app entrega dois flavors de propósito. Eles visam níveis de API diferentes e constroem
-a partir do mesmo código-fonte; apenas o alvo e alguns caminhos de código protegidos diferem. Uma mudança
+a partir do mesmo código-fonte, apenas o alvo e alguns caminhos de código protegidos diferem. Uma mudança
 que toca código nativo ou um caminho específico de flavor deve ser construída e verificada em
 **ambos** os flavors, não apenas naquele sobre o qual você está iterando.
 
@@ -58,7 +86,7 @@ que toca código nativo ou um caminho específico de flavor deve ser construída
 
 A lente nativa é uma única unidade de tradução C++ sem dependências, construída pelo NDK como
 um pequeno `.so`, vinculada por nome via `RegisterNatives`. Ela é compilada como parte da
-build Gradle normal; não há etapa separada. Ela é mantida deliberadamente minúscula e simples.
+build Gradle normal, não há etapa separada. Ela é mantida deliberadamente minúscula e simples.
 
 ## Onde as coisas ficam
 
@@ -75,4 +103,4 @@ Veja [Arquitetura](pt-ARCHITECTURE) para saber como as peças se encaixam, e
 
 ---
 
-> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING)._
+> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas, veja [CONTRIBUTING.md](pt-CONTRIBUTING)._

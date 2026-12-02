@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](hi-ARCHITECTURE) · [العربية](hi-ARCHITECTURE) · [Čeština](hi-ARCHITECTURE) · [Deutsch](hi-ARCHITECTURE) · [Español](hi-ARCHITECTURE) · [فارسی](hi-ARCHITECTURE) · [Français](hi-ARCHITECTURE) · हिन्दी · [Bahasa Indonesia](hi-ARCHITECTURE) · [Italiano](hi-ARCHITECTURE) · [日本語](hi-ARCHITECTURE) · [한국어](hi-ARCHITECTURE) · [Nederlands](hi-ARCHITECTURE) · [Polski](hi-ARCHITECTURE) · [Português](hi-ARCHITECTURE) · [Русский](hi-ARCHITECTURE) · [Svenska](hi-ARCHITECTURE) · [ไทย](hi-ARCHITECTURE) · [Türkçe](hi-ARCHITECTURE) · [Українська](hi-ARCHITECTURE) · [Tiếng Việt](hi-ARCHITECTURE) · [中文](hi-ARCHITECTURE)
+
+---
+
 # आर्किटेक्चर
 
 यह एक उच्च-स्तरीय मानचित्र है कि VD Infos को कैसे जोड़ा गया है। यह ऐप के आकार का वर्णन करता है,
@@ -11,7 +39,7 @@
 ## डिज़ाइन लक्ष्य
 
 - **एक मान, हर मेथड।** जानकारी के हर टुकड़े के लिए, उसे हर उस मेथड के ज़रिए पढ़ें जो उसे पढ़
-  सकता है और पठनों को पंक्तिबद्ध करें। एक डिबगर सबूत सामने लाता है; वह फ़ैसला नहीं सुनाता।
+  सकता है और पठनों को पंक्तिबद्ध करें। एक डिबगर सबूत सामने लाता है, वह फ़ैसला नहीं सुनाता।
 - **डिवाइस पर और शांत।** कोई नेटवर्क नहीं, कोई खाता नहीं, कोई पृष्ठभूमि कार्य नहीं। ऐप केवल तभी
   चलता है जब वह खुला हो।
 - **मशीनों द्वारा पठनीय।** पूरा परिणाम एक ही मशीन-पठनीय दस्तावेज़ है, इसलिए एक टूल को वही चित्र
@@ -46,7 +74,7 @@ ui/             Jetpack Compose, Material 3, dynamic colour, live progress
 cpp/            native_probes.cpp: the native lens, dependency-free
 ```
 
-- **समानांतरता।** जाँचें एक सीमित परमिट गणना वाले डिस्पैचर पर फैलती हैं; परिणाम पूरे होने पर
+- **समानांतरता।** जाँचें एक सीमित परमिट गणना वाले डिस्पैचर पर फैलती हैं, परिणाम पूरे होने पर
   UI में स्ट्रीम होते हैं, एक लाइव प्रगति संकेतक के साथ।
 - **पृष्ठभूमि में कुछ नहीं।** कोई सेवाएँ नहीं और कोई निर्धारित स्कैन नहीं। ऐप केवल तभी पढ़ता है जब
   वह खुला हो और निष्क्रिय छोड़े जाने पर खुद को बंद कर लेता है।
@@ -78,4 +106,4 @@ cpp/            native_probes.cpp: the native lens, dependency-free
 
 ---
 
-> _यह दस्तावेज़ Claude (Anthropic) से तैयार किया गया है और इसे VD171 द्वारा अनुरक्षित किया जाता है। सुधार और संशोधन का स्वागत है; देखें [CONTRIBUTING.md](hi-CONTRIBUTING)।_
+> _यह दस्तावेज़ Claude (Anthropic) से तैयार किया गया है और इसे VD171 द्वारा अनुरक्षित किया जाता है। सुधार और संशोधन का स्वागत है, देखें [CONTRIBUTING.md](hi-CONTRIBUTING)।_

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](it-CONTRIBUTING) · [العربية](it-CONTRIBUTING) · [Čeština](it-CONTRIBUTING) · [Deutsch](it-CONTRIBUTING) · [Español](it-CONTRIBUTING) · [فارسی](it-CONTRIBUTING) · [Français](it-CONTRIBUTING) · [हिन्दी](it-CONTRIBUTING) · [Bahasa Indonesia](it-CONTRIBUTING) · Italiano · [日本語](it-CONTRIBUTING) · [한국어](it-CONTRIBUTING) · [Nederlands](it-CONTRIBUTING) · [Polski](it-CONTRIBUTING) · [Português](it-CONTRIBUTING) · [Русский](it-CONTRIBUTING) · [Svenska](it-CONTRIBUTING) · [ไทย](it-CONTRIBUTING) · [Türkçe](it-CONTRIBUTING) · [Українська](it-CONTRIBUTING) · [Tiếng Việt](it-CONTRIBUTING) · [中文](it-CONTRIBUTING)
+
+---
+
 # Contribuire
 
 Grazie per il tuo interesse in VD Infos. I contributi sono benvenuti: liste di rilevamento,
@@ -13,16 +41,16 @@ Gran parte di ciò che l'app cerca risiede come **liste di testo semplice** sott
 `VDInfos/app/src/main/assets/data/`, non come codice. Aggiungere o rimuovere un target è modificare
 una riga e aprire una pull request:
 
-- `*_apps.txt` - un nome di pacchetto per riga.
-- `props.txt` - il catalogo delle proprietà di sistema, `CATEGORY<tab>key`.
-- `spoof_keys.txt` - la matrice delle impostazioni, `key:TYPE`.
-- `known_certs.txt` - il catalogo dei certificati di firma, `SHA-256<tab>owner` (l'hash
+- `*_apps.txt`, un nome di pacchetto per riga.
+- `props.txt`, il catalogo delle proprietà di sistema, `CATEGORY<tab>key`.
+- `spoof_keys.txt`, la matrice delle impostazioni, `key:TYPE`.
+- `known_certs.txt`, il catalogo dei certificati di firma, `SHA-256<tab>owner` (l'hash
   completo, preso da un APK reale con `apksigner verify --print-certs`).
-- altri file `.txt` - una voce per riga (frammenti di nomi di moduli del kernel, nomi di file,
+- altri file `.txt`, una voce per riga (frammenti di nomi di moduli del kernel, nomi di file,
   e così via).
 
 Un `#` inizia un commento e le righe vuote vengono ignorate. Alcuni file contengono alcuni campi separati da spazi
-o tabulazioni per riga, o marcatori facoltativi; mantieni la forma delle righe già
+o tabulazioni per riga, o marcatori facoltativi, mantieni la forma delle righe già
 presenti nel file.
 
 ## Regole di base
@@ -51,7 +79,7 @@ esattamente questo.
 ## Codice
 
 - Compila in release, mai in debug. Testa su un dispositivo reale. Vedi [Compilazione](it-BUILDING).
-- Tieni i commenti fuori dal codice; i nomi spiegano l'intento. L'unica intestazione è il banner
+- Tieni i commenti fuori dal codice, i nomi spiegano l'intento. L'unica intestazione è il banner
   della licenza in cima a ciascun file sorgente.
 - Corrispondi allo stile esistente e mantieni le modifiche focalizzate.
 
@@ -64,4 +92,4 @@ Contribuendo accetti che il tuo contributo sia concesso in licenza sotto la
 
 ---
 
-> _Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VD171. Correzioni e miglioramenti sono benvenuti; vedi [CONTRIBUTING.md](it-CONTRIBUTING)._
+> _Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VD171. Correzioni e miglioramenti sono benvenuti, vedi [CONTRIBUTING.md](it-CONTRIBUTING)._

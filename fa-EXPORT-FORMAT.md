@@ -2,9 +2,37 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](fa-EXPORT-FORMAT) · [العربية](fa-EXPORT-FORMAT) · [Čeština](fa-EXPORT-FORMAT) · [Deutsch](fa-EXPORT-FORMAT) · [Español](fa-EXPORT-FORMAT) · فارسی · [Français](fa-EXPORT-FORMAT) · [हिन्दी](fa-EXPORT-FORMAT) · [Bahasa Indonesia](fa-EXPORT-FORMAT) · [Italiano](fa-EXPORT-FORMAT) · [日本語](fa-EXPORT-FORMAT) · [한국어](fa-EXPORT-FORMAT) · [Nederlands](fa-EXPORT-FORMAT) · [Polski](fa-EXPORT-FORMAT) · [Português](fa-EXPORT-FORMAT) · [Русский](fa-EXPORT-FORMAT) · [Svenska](fa-EXPORT-FORMAT) · [ไทย](fa-EXPORT-FORMAT) · [Türkçe](fa-EXPORT-FORMAT) · [Українська](fa-EXPORT-FORMAT) · [Tiếng Việt](fa-EXPORT-FORMAT) · [中文](fa-EXPORT-FORMAT)
+
+---
+
 # قالب خروجی
 
-گزارشی که VD Infos خروجی می‌گیرد - و `last_snapshot.json` که پس از هر اسکن می‌نویسد -
+گزارشی که VD Infos خروجی می‌گیرد, و `last_snapshot.json` که پس از هر اسکن می‌نویسد,
 یک شیء JSON با شکلی پایدار و مستند است. این صفحه طرحواره است. ساختار را
 توصیف می‌کند تا یک ابزار بتواند آن را تجزیه کند؛ کاوشگرهای منفرد را فهرست نمی‌کند
 و هیچ خوانشی را برای شما تفسیر نمی‌کند.

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](nl-SECURITY) · [العربية](nl-SECURITY) · [Čeština](nl-SECURITY) · [Deutsch](nl-SECURITY) · [Español](nl-SECURITY) · [فارسی](nl-SECURITY) · [Français](nl-SECURITY) · [हिन्दी](nl-SECURITY) · [Bahasa Indonesia](nl-SECURITY) · [Italiano](nl-SECURITY) · [日本語](nl-SECURITY) · [한국어](nl-SECURITY) · Nederlands · [Polski](nl-SECURITY) · [Português](nl-SECURITY) · [Русский](nl-SECURITY) · [Svenska](nl-SECURITY) · [ไทย](nl-SECURITY) · [Türkçe](nl-SECURITY) · [Українська](nl-SECURITY) · [Tiếng Việt](nl-SECURITY) · [中文](nl-SECURITY)
+
+---
+
 # Beveiligingsbeleid
 
 VD Infos is een privacytool die gevoelige apparaatstaat leest, dus
@@ -13,7 +41,7 @@ Meld beveiligingsproblemen alsjeblieft **prive**, niet in een openbare issue:
 
 - E-mail **vd.priv8@pm.me**.
 - Beschrijf het probleem, de getroffen versie, en hoe het te reproduceren.
-- Als het gaat over gegevensblootstelling, beschrijf de klasse van het probleem; je hoeft
+- Als het gaat over gegevensblootstelling, beschrijf de klasse van het probleem, je hoeft
   geen werkende exploit mee te sturen.
 
 Je krijgt zo snel mogelijk een reactie. Geef alsjeblieft een redelijke termijn om het
@@ -34,7 +62,7 @@ Vanwege wat VD Infos belooft, zijn deze bijzonder belangrijk:
 ## Wat geen beveiligingsprobleem is
 
 - Een meting die er "fout" uitziet maar de eerlijke waarde is die een methode teruggaf.
-  VD Infos rapporteert wat elke methode zei; het lezen van de vergelijking is aan jou. Zie
+  VD Infos rapporteert wat elke methode zei, het lezen van de vergelijking is aan jou. Zie
   de [gebruikershandleiding](nl-USER-GUIDE).
 - Een meting die als niet beschikbaar is gemarkeerd. Dat betekent dat een methode die
   waarde niet kon lezen op jouw apparaat, wat zelf deel is van de vergelijking.
@@ -48,4 +76,4 @@ laatste build voordat je meldt.
 
 ---
 
-> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom, zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

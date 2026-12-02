@@ -2,11 +2,39 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](sv-AI-AGENTS) · [العربية](sv-AI-AGENTS) · [Čeština](sv-AI-AGENTS) · [Deutsch](sv-AI-AGENTS) · [Español](sv-AI-AGENTS) · [فارسی](sv-AI-AGENTS) · [Français](sv-AI-AGENTS) · [हिन्दी](sv-AI-AGENTS) · [Bahasa Indonesia](sv-AI-AGENTS) · [Italiano](sv-AI-AGENTS) · [日本語](sv-AI-AGENTS) · [한국어](sv-AI-AGENTS) · [Nederlands](sv-AI-AGENTS) · [Polski](sv-AI-AGENTS) · [Português](sv-AI-AGENTS) · [Русский](sv-AI-AGENTS) · Svenska · [ไทย](sv-AI-AGENTS) · [Türkçe](sv-AI-AGENTS) · [Українська](sv-AI-AGENTS) · [Tiếng Việt](sv-AI-AGENTS) · [中文](sv-AI-AGENTS)
+
+---
+
 # VD Infos för AI-agenter
 
 VD Infos är **byggd för att läsas av maskiner, inte bara av människor**. En metoddebugger för
-enheter producerar en mängd strukturerade bevis - varje värde, läst genom varje metod, uppställt
-för jämförelse - och de bevisen är långt mer användbara för en agent som data än som en skärmbild.
+enheter producerar en mängd strukturerade bevis, varje värde, läst genom varje metod, uppställt
+för jämförelse, och de bevisen är långt mer användbara för en agent som data än som en skärmbild.
 Så hela resultatet är tillgängligt som ett maskinläsbart dokument, och appen är utformad kring det
 från grunden.
 
@@ -15,7 +43,7 @@ enheten genom ett skal, är den här sidan för dig.
 
 ## Varför den är agentvänlig
 
-- **Ett dokument, inte en skärm.** Hela skanningen - varje sond, varje lins, varje domslut - är
+- **Ett dokument, inte en skärm.** Hela skanningen, varje sond, varje lins, varje domslut, är
   ett enda JSON-objekt. Ingen OCR, ingen skärmskrapning, inget tryckande genom hopfällda kort.
 - **Samma data som gränssnittet har.** Filen är inte en sammanfattning. Den är exakt vad appen
   håller internt: skärmen visar den första avläsningen av ett hopfällt objekt, filen har dem alla.
@@ -37,7 +65,7 @@ su -c cat /data/data/ru.vd171.vdinfos/files/last_snapshot.json
 
 - **Vad den innehåller:** varje sond med sitt domslut och värdet från varje lins, i samma JSON som
   exportknappen.
-- **När den uppdateras:** i slutet av varje skanning. Kör en skanning först; filen håller alltid
+- **När den uppdateras:** i slutet av varje skanning. Kör en skanning först, filen håller alltid
   den senaste.
 - **Krav:** root, eftersom filen bor i appens privata lagring. Utan root, använd åtgärden **dela /
   spara som JSON** i appen istället och läs filen som agenten lämnas.
@@ -46,14 +74,14 @@ su -c cat /data/data/ru.vd171.vdinfos/files/last_snapshot.json
 
 1. Säkerställ att appen är installerad (**SDK_35**-APK:n från
    [Releases](https://github.com/VD171/VD-Infos/releases)).
-2. Utlös en skanning - en person trycker på skanna, eller en automation startar appens
-   skanningsskärm - och vänta på att den slutförs.
+2. Utlös en skanning, en person trycker på skanna, eller en automation startar appens
+   skanningsskärm, och vänta på att den slutförs.
 3. Läs `files/last_snapshot.json` med kommandot ovan.
 4. Tolka den med [exportformatet](sv-EXPORT-FORMAT) som ditt schema: iterera sonderna, läs varje
    ens `verdict`, och ställ upp per-lins-`values`.
 5. Agera på det strukturerade resultatet i ditt eget arbetsflöde.
 
-Agenten avgör vad avläsningarna betyder för uppgiften i fråga; VD Infos tillhandahåller bevisen,
+Agenten avgör vad avläsningarna betyder för uppgiften i fråga, VD Infos tillhandahåller bevisen,
 rent och fullständigt.
 
 ## Vad agenten får, och vad den inte får
@@ -74,12 +102,12 @@ agent kan behandla som ett schema. Om du bygger ett verktyg ovanpå VD Infos, b�
 
 ## Relaterade sidor
 
-- [Exportformat](sv-EXPORT-FORMAT) - JSON-schemat, fält för fält.
-- [Användarguide](sv-USER-GUIDE) - installera, skanna och dela.
-- [Arkitektur](sv-ARCHITECTURE) - hur appen är uppbyggd.
+- [Exportformat](sv-EXPORT-FORMAT), JSON-schemat, fält för fält.
+- [Användarguide](sv-USER-GUIDE), installera, skanna och dela.
+- [Arkitektur](sv-ARCHITECTURE), hur appen är uppbyggd.
 
 <!-- doc-footer -->
 
 ---
 
-> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas, se [CONTRIBUTING.md](sv-CONTRIBUTING)._

@@ -2,11 +2,39 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](tr-EXPORT-FORMAT) · [العربية](tr-EXPORT-FORMAT) · [Čeština](tr-EXPORT-FORMAT) · [Deutsch](tr-EXPORT-FORMAT) · [Español](tr-EXPORT-FORMAT) · [فارسی](tr-EXPORT-FORMAT) · [Français](tr-EXPORT-FORMAT) · [हिन्दी](tr-EXPORT-FORMAT) · [Bahasa Indonesia](tr-EXPORT-FORMAT) · [Italiano](tr-EXPORT-FORMAT) · [日本語](tr-EXPORT-FORMAT) · [한국어](tr-EXPORT-FORMAT) · [Nederlands](tr-EXPORT-FORMAT) · [Polski](tr-EXPORT-FORMAT) · [Português](tr-EXPORT-FORMAT) · [Русский](tr-EXPORT-FORMAT) · [Svenska](tr-EXPORT-FORMAT) · [ไทย](tr-EXPORT-FORMAT) · Türkçe · [Українська](tr-EXPORT-FORMAT) · [Tiếng Việt](tr-EXPORT-FORMAT) · [中文](tr-EXPORT-FORMAT)
+
+---
+
 # Dışa aktarma biçimi
 
-VD Infos'un dışa aktardığı rapor - ve her taramadan sonra yazdığı `last_snapshot.json` - kararlı,
+VD Infos'un dışa aktardığı rapor, ve her taramadan sonra yazdığı `last_snapshot.json`, kararlı,
 belgelenmiş bir biçime sahip tek bir JSON nesnesidir. Bu sayfa şemadır. Bir aracın ayrıştırabilmesi
-için yapıyı tanımlar; tek tek probları listelemez veya sizin için herhangi bir okumayı yorumlamaz.
+için yapıyı tanımlar, tek tek probları listelemez veya sizin için herhangi bir okumayı yorumlamaz.
 
 ## Üst düzey: anlık görüntü
 
@@ -126,7 +154,7 @@ için yapıyı tanımlar; tek tek probları listelemez veya sizin için herhangi
 `spec.sensitive` değeri `true` olduğunda, probun okumaları kimlik taşıyan bir değer taşır (bir seri
 numarası, IMEI, MAC adresi, reklam kimliği ve benzeri). **Paylaşılan veya dışa aktarılan** raporda o
 değerler ve ayrıntıları, herkese açık bir yere yapıştırılan bir raporun kişisel tanımlayıcıları
-sızdırmaması için bir redaksiyon işaretçisiyle değiştirilir; prob, hükmü ve yapı korunur. Yalnızca
+sızdırmaması için bir redaksiyon işaretçisiyle değiştirilir, prob, hükmü ve yapı korunur. Yalnızca
 uygulama veya root tarafından okunabilen cihazdaki `last_snapshot.json`, gerçek değerleri saklar.
 
 ## Onu okuma
@@ -141,4 +169,4 @@ Dosyayı cihazda nasıl elde edeceğiniz için [Yapay zeka ajanları](tr-AI-AGEN
 
 ---
 
-> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır, bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

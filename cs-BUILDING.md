@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](cs-BUILDING) · [العربية](cs-BUILDING) · Čeština · [Deutsch](cs-BUILDING) · [Español](cs-BUILDING) · [فارسی](cs-BUILDING) · [Français](cs-BUILDING) · [हिन्दी](cs-BUILDING) · [Bahasa Indonesia](cs-BUILDING) · [Italiano](cs-BUILDING) · [日本語](cs-BUILDING) · [한국어](cs-BUILDING) · [Nederlands](cs-BUILDING) · [Polski](cs-BUILDING) · [Português](cs-BUILDING) · [Русский](cs-BUILDING) · [Svenska](cs-BUILDING) · [ไทย](cs-BUILDING) · [Türkçe](cs-BUILDING) · [Українська](cs-BUILDING) · [Tiếng Việt](cs-BUILDING) · [中文](cs-BUILDING)
+
+---
+
 # Sestavení VD Infos
 
 VD Infos je standardní Android Gradle projekt: Kotlin a Jetpack Compose, s malou nativní
@@ -23,8 +51,8 @@ VD Infos je standardní Android Gradle projekt: Kotlin a Jetpack Compose, s malo
 
 Toto produkuje **dvě APK**, jedno na flavor:
 
-- **modern** (`SDK_35`) - striktní moderní sandbox, build, který se má použít.
-- **compat** (`SDK_27`) - starší cíl API, pouze pro srovnání bok po boku.
+- **modern** (`SDK_35`), striktní moderní sandbox, build, který se má použít.
+- **compat** (`SDK_27`), starší cíl API, pouze pro srovnání bok po boku.
 
 Výstupy přistanou v:
 
@@ -49,7 +77,7 @@ nepodepsané. Poskytněte svůj vlastní keystore k podepsání svých vlastníc
 ## Dva flavory
 
 Aplikace dodává dva flavory záměrně. Cílí na různé úrovně API a sestavují se ze
-stejného zdroje; liší se jen cíl a pár ošetřených cest kódu. Změna, která se dotýká
+stejného zdroje, liší se jen cíl a pár ošetřených cest kódu. Změna, která se dotýká
 nativního kódu nebo cesty specifické pro flavor, by měla být sestavena a zkontrolována v
 **obou** flavorech, ne jen v tom, ve kterém iterujete.
 
@@ -57,7 +85,7 @@ nativního kódu nebo cesty specifické pro flavor, by měla být sestavena a zk
 
 Nativní čočka je jedna, na závislostech nezávislá překladová jednotka C++ sestavená NDK
 jako jedna malá `.so`, vázaná podle názvu přes `RegisterNatives`. Kompiluje se jako
-součást normálního Gradle buildu; není zde žádný samostatný krok. Je držena záměrně
+součást normálního Gradle buildu, není zde žádný samostatný krok. Je držena záměrně
 drobná a jednoduchá.
 
 ## Kde věci žijí
@@ -75,4 +103,4 @@ Viz [Architektura](cs-ARCHITECTURE) pro to, jak do sebe díly zapadají, a
 
 ---
 
-> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING)._
+> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány, viz [CONTRIBUTING.md](cs-CONTRIBUTING)._

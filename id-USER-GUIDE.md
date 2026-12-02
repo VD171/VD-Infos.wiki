@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](id-USER-GUIDE) · [العربية](id-USER-GUIDE) · [Čeština](id-USER-GUIDE) · [Deutsch](id-USER-GUIDE) · [Español](id-USER-GUIDE) · [فارسی](id-USER-GUIDE) · [Français](id-USER-GUIDE) · [हिन्दी](id-USER-GUIDE) · Bahasa Indonesia · [Italiano](id-USER-GUIDE) · [日本語](id-USER-GUIDE) · [한국어](id-USER-GUIDE) · [Nederlands](id-USER-GUIDE) · [Polski](id-USER-GUIDE) · [Português](id-USER-GUIDE) · [Русский](id-USER-GUIDE) · [Svenska](id-USER-GUIDE) · [ไทย](id-USER-GUIDE) · [Türkçe](id-USER-GUIDE) · [Українська](id-USER-GUIDE) · [Tiếng Việt](id-USER-GUIDE) · [中文](id-USER-GUIDE)
+
+---
+
 # Panduan pengguna VD Infos
 
 VD Infos adalah **debugger metode perangkat**. Ia membaca setiap nilai perangkat melalui setiap
@@ -30,15 +58,15 @@ milik Anda untuk dibaca, di perangkat Anda sendiri.
 Android menyerahkan banyak informasi perangkat Anda ke setiap aplikasi yang Anda pasang. VD Infos
 menunjukkan kepada Anda sebuah contoh dari apa yang dapat dibaca oleh aplikasi biasa, dan ia melakukannya sebagai *debugger
 metode*: untuk setiap potong informasi ia membaca nilai melalui **setiap metode
-yang dapat membacanya** - API platform, properti sistem, panggilan nativa, system manager,
-content provider, berkas, syscall, dan atestasi kunci perangkat keras (TEE) - dan menyejajarkannya sehingga Anda dapat membandingkan. Ia adalah lensa,
+yang dapat membacanya**, API platform, properti sistem, panggilan nativa, system manager,
+content provider, berkas, syscall, dan atestasi kunci perangkat keras (TEE), dan menyejajarkannya sehingga Anda dapat membandingkan. Ia adalah lensa,
 bukan mesin vonis: ia memunculkan pembacaan dan menyerahkan pembacaannya kepada Anda.
 
 ## 2. Apa yang bukan
 
 - Ia **bukan** pembersih, booster, atau alat penyembunyi. Ia tidak mengubah apa pun pada
-  sistem Anda; ia hanya membaca dan membandingkan.
-- Ia **bukan** skor lulus/gagal. Ia menunjukkan kepada Anda pembacaan mentah; apa artinya bagi
+  sistem Anda, ia hanya membaca dan membandingkan.
+- Ia **bukan** skor lulus/gagal. Ia menunjukkan kepada Anda pembacaan mentah, apa artinya bagi
   pengaturan Anda adalah milik Anda untuk dinilai, di perangkat Anda.
 - Ia **tidak** membutuhkan internet, dan ia bekerja sepenuhnya dengan internet diblokir.
 
@@ -47,16 +75,16 @@ bukan mesin vonis: ia memunculkan pembacaan dan menyerahkan pembacaannya kepada 
 - Android 8.0 (API 26) atau lebih baru.
 - Tidak ada izin khusus yang diperlukan untuk memulai. Beberapa pembacaan menjadi tersedia hanya jika
   Anda memberikan izin yang sesuai (misalnya akses penggunaan), dan beberapa hanya ada
-  pada perangkat yang di-root; ketika sebuah pembacaan tidak tersedia, aplikasi cukup menunjukkan bahwa ia tidak
+  pada perangkat yang di-root, ketika sebuah pembacaan tidak tersedia, aplikasi cukup menunjukkan bahwa ia tidak
   tersedia.
 
 ## 4. APK mana yang harus dipasang
 
 Setiap rilis menerbitkan **dua APK**:
 
-- **SDK_35** - menargetkan sandbox modern yang ketat. Inilah yang harus digunakan.
-- **SDK_27** - menargetkan level API yang lebih lama. Ia berguna
-  hanya untuk perbandingan berdampingan; kebanyakan orang tidak membutuhkannya.
+- **SDK_35**, menargetkan sandbox modern yang ketat. Inilah yang harus digunakan.
+- **SDK_27**, menargetkan level API yang lebih lama. Ia berguna
+  hanya untuk perbandingan berdampingan, kebanyakan orang tidak membutuhkannya.
 
 Keduanya dipasang pada Android 8.0 dan lebih baru. Unduh keduanya dari halaman
 [Releases](https://github.com/VD171/VD-Infos/releases).
@@ -65,7 +93,7 @@ Keduanya dipasang pada Android 8.0 dan lebih baru. Unduh keduanya dari halaman
 
 1. Unduh APK **SDK_35** dari Releases dan pasang (Anda mungkin perlu mengizinkan
    pemasangan dari peramban atau pengelola berkas Anda).
-2. Buka aplikasi. Ia langsung membuka ke layar pemindaian; tidak ada akun, tidak ada
+2. Buka aplikasi. Ia langsung membuka ke layar pemindaian, tidak ada akun, tidak ada
    masuk, dan tidak ada penyiapan.
 3. Secara opsional berikan izin yang ditanyakan aplikasi (seperti akses penggunaan) untuk membuka
    pembacaan yang bergantung padanya. Ini sepenuhnya opsional.
@@ -73,7 +101,7 @@ Keduanya dipasang pada Android 8.0 dan lebih baru. Unduh keduanya dari halaman
 ## 6. Menjalankan pemindaian
 
 Ketuk aksi pemindaian. Aplikasi menyebarkan sondanya secara paralel dan mengalirkan hasil ke dalam
-daftar saat mereka tiba, dengan indikator kemajuan langsung. Pemindaian selesai dengan sendirinya; ia
+daftar saat mereka tiba, dengan indikator kemajuan langsung. Pemindaian selesai dengan sendirinya, ia
 membaca hanya selagi aplikasi terbuka, tidak menjaga apa pun berjalan di latar belakang, dan menutup
 dirinya sendiri ketika dibiarkan menganggur.
 
@@ -85,17 +113,17 @@ Setiap item adalah kartu yang menyejajarkan pembacaan dari setiap lensa (metode 
 metode nativa, shell, dan seterusnya). Warna kartu memberi tahu Anda, sekilas,
 bagaimana pembacaan itu berhubungan satu sama lain:
 
-- **Cocok** - setiap lensa setuju. Metode-metode mengembalikan nilai yang sama.
-- **Divergensi** - lensa-lensa tidak setuju. Satu metode mengembalikan sesuatu yang berbeda
+- **Cocok**, setiap lensa setuju. Metode-metode mengembalikan nilai yang sama.
+- **Divergensi**, lensa-lensa tidak setuju. Satu metode mengembalikan sesuatu yang berbeda
   dari yang lain.
-- **Informasi** - sebuah pembacaan yang ditampilkan untuk referensi, tidak divoting.
-- **Tunggal / tidak tersedia** - hanya satu lensa yang dapat membacanya, atau tidak ada.
+- **Informasi**, sebuah pembacaan yang ditampilkan untuk referensi, tidak divoting.
+- **Tunggal / tidak tersedia**, hanya satu lensa yang dapat membacanya, atau tidak ada.
 
 Kartu selalu menampilkan matriks pembacaan lengkap, jadi Anda dapat melihat persis lensa mana
-mengatakan apa. Kartu yang diciutkan menampilkan pembacaan pertamanya; bentangkan untuk melihat semuanya.
+mengatakan apa. Kartu yang diciutkan menampilkan pembacaan pertamanya, bentangkan untuk melihat semuanya.
 
 Itulah sejauh mana aplikasi berbicara untuk Anda. **Apa arti suatu divergensi tertentu di
-perangkat Anda, dan apa yang harus dilakukan tentangnya, adalah milik Anda untuk diselidiki** - itulah seluruh inti
+perangkat Anda, dan apa yang harus dilakukan tentangnya, adalah milik Anda untuk diselidiki**, itulah seluruh inti
 dari sebuah debugger: ia menaruh bukti di depan Anda dan membiarkan Anda membacanya. Gunakan
 kotak pencarian untuk menyaring berdasarkan properti atau nilai, dan chip filter untuk mempersempit daftar.
 
@@ -103,13 +131,13 @@ kotak pencarian untuk menyaring berdasarkan properti atau nilai, dan chip filter
 
 Aksi berbagi dan simpan menyerahkan kepada Anda **seluruh hasil**, bukan hanya apa yang ada di layar:
 
-- **Bagikan / simpan sebagai JSON** - laporan lengkap dalam bentuk yang dapat dibaca mesin, data yang
+- **Bagikan / simpan sebagai JSON**, laporan lengkap dalam bentuk yang dapat dibaca mesin, data yang
   sama yang disimpan aplikasi secara internal. Inilah format untuk disimpan atau diberikan ke sebuah alat.
-- **Bagikan sebagai teks** - ringkasan ringkas yang dapat dibaca manusia dari divergensi-divergensi.
+- **Bagikan sebagai teks**, ringkasan ringkas yang dapat dibaca manusia dari divergensi-divergensi.
 
 Nilai yang membawa identitas (nomor seri, IMEI, alamat MAC, ID iklan, dan sejenisnya)
 **disamarkan dalam laporan yang diekspor** sehingga laporan yang Anda tempel ke dalam utas publik
-tidak membocorkan pengidentifikasi Anda sendiri; vonis dan strukturnya dipertahankan. Salinan
+tidak membocorkan pengidentifikasi Anda sendiri, vonis dan strukturnya dipertahankan. Salinan
 di perangkat yang hanya Anda (atau root) yang dapat membaca menyimpan nilai asli.
 
 ## 9. Untuk agen AI
@@ -129,7 +157,7 @@ secara manual. Ia menggunakan Material 3 dengan warna dinamis dan mengikuti peng
 
 Semuanya berjalan di perangkat. Tidak ada pembacaan yang dikirim ke mana pun, dan laporan meninggalkan perangkat
 hanya ketika Anda secara eksplisit membagikan atau menyimpannya. Setiap pemindaian menyimpan laporan lengkapnya di penyimpanan
-privat aplikasi (`files/last_snapshot.json`) sehingga alat dapat membacanya; hanya aplikasi itu sendiri
+privat aplikasi (`files/last_snapshot.json`) sehingga alat dapat membacanya, hanya aplikasi itu sendiri
 atau root yang dapat membaca berkas itu, pemindaian berikutnya menimpanya, dan ia tidak pernah meninggalkan perangkat.
 Lihat [Privasi](id-PRIVACY) untuk pernyataan lengkap.
 
@@ -139,22 +167,22 @@ Lihat [Privasi](id-PRIVACY) untuk pernyataan lengkap.
 
 **Apakah ia membutuhkan root?** Tidak. Aplikasi berjalan tanpa root. Segelintir pembacaan hanya ada
 pada perangkat yang di-root, dan berkas laporan privat hanya dapat dibaca kembali oleh root atau aplikasi
-itu sendiri; segala sesuatu yang lain bekerja tanpa root.
+itu sendiri, segala sesuatu yang lain bekerja tanpa root.
 
-**Apakah ia membutuhkan internet?** Tidak. Ia bekerja sepenuhnya luring; blokir akses jaringannya jika
+**Apakah ia membutuhkan internet?** Tidak. Ia bekerja sepenuhnya luring, blokir akses jaringannya jika
 Anda mau.
 
 **APK mana yang harus saya gunakan?** SDK_35. Build SDK_27 ada hanya untuk perbandingan.
 
 **Mengapa beberapa item mengatakan tidak tersedia?** Karena metode itu tidak dapat membaca nilai itu pada
-perangkat Anda - izin yang hilang, aturan sandbox, atau perangkat keras yang tidak hadir.
+perangkat Anda, izin yang hilang, aturan sandbox, atau perangkat keras yang tidak hadir.
 Itu sendiri adalah bagian dari perbandingan.
 
 **Di mana saya melaporkan masalah atau menyarankan target deteksi?** Lihat
-[Berkontribusi](id-CONTRIBUTING); kebanyakan daftar deteksi adalah teks biasa dan tidak membutuhkan kode.
+[Berkontribusi](id-CONTRIBUTING), kebanyakan daftar deteksi adalah teks biasa dan tidak membutuhkan kode.
 
 <!-- doc-footer -->
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan, lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

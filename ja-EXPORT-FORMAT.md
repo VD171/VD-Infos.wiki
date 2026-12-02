@@ -2,9 +2,37 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ja-EXPORT-FORMAT) · [العربية](ja-EXPORT-FORMAT) · [Čeština](ja-EXPORT-FORMAT) · [Deutsch](ja-EXPORT-FORMAT) · [Español](ja-EXPORT-FORMAT) · [فارسی](ja-EXPORT-FORMAT) · [Français](ja-EXPORT-FORMAT) · [हिन्दी](ja-EXPORT-FORMAT) · [Bahasa Indonesia](ja-EXPORT-FORMAT) · [Italiano](ja-EXPORT-FORMAT) · 日本語 · [한국어](ja-EXPORT-FORMAT) · [Nederlands](ja-EXPORT-FORMAT) · [Polski](ja-EXPORT-FORMAT) · [Português](ja-EXPORT-FORMAT) · [Русский](ja-EXPORT-FORMAT) · [Svenska](ja-EXPORT-FORMAT) · [ไทย](ja-EXPORT-FORMAT) · [Türkçe](ja-EXPORT-FORMAT) · [Українська](ja-EXPORT-FORMAT) · [Tiếng Việt](ja-EXPORT-FORMAT) · [中文](ja-EXPORT-FORMAT)
+
+---
+
 # エクスポート形式
 
-VD Infos がエクスポートするレポート - そして各スキャンのあとに書き込む `last_snapshot.json` -
+VD Infos がエクスポートするレポート, そして各スキャンのあとに書き込む `last_snapshot.json`,
 は、安定した、文書化された形を持つ 1 つの JSON オブジェクトです。このページはそのスキーマです。
 ツールが解析できるよう構造を記述します。個々のプローブを列挙したり、何らかの読み取りを解釈
 したりはしません。

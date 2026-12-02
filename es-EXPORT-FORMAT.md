@@ -2,11 +2,39 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](es-EXPORT-FORMAT) · [العربية](es-EXPORT-FORMAT) · [Čeština](es-EXPORT-FORMAT) · [Deutsch](es-EXPORT-FORMAT) · Español · [فارسی](es-EXPORT-FORMAT) · [Français](es-EXPORT-FORMAT) · [हिन्दी](es-EXPORT-FORMAT) · [Bahasa Indonesia](es-EXPORT-FORMAT) · [Italiano](es-EXPORT-FORMAT) · [日本語](es-EXPORT-FORMAT) · [한국어](es-EXPORT-FORMAT) · [Nederlands](es-EXPORT-FORMAT) · [Polski](es-EXPORT-FORMAT) · [Português](es-EXPORT-FORMAT) · [Русский](es-EXPORT-FORMAT) · [Svenska](es-EXPORT-FORMAT) · [ไทย](es-EXPORT-FORMAT) · [Türkçe](es-EXPORT-FORMAT) · [Українська](es-EXPORT-FORMAT) · [Tiếng Việt](es-EXPORT-FORMAT) · [中文](es-EXPORT-FORMAT)
+
+---
+
 # Formato de exportación
 
-El informe que VD Infos exporta - y el `last_snapshot.json` que escribe tras cada escaneo -
+El informe que VD Infos exporta, y el `last_snapshot.json` que escribe tras cada escaneo,
 es un objeto JSON con una forma estable y documentada. Esta página es el esquema. Describe
-la estructura para que una herramienta pueda analizarla; no enumera las sondas individuales
+la estructura para que una herramienta pueda analizarla, no enumera las sondas individuales
 ni interpreta ninguna lectura por ti.
 
 ## Nivel superior: la instantánea
@@ -127,14 +155,14 @@ Cada entrada en `results` es una sonda con su veredicto y la lectura de cada len
 Cuando `spec.sensitive` es `true`, las lecturas de la sonda llevan un valor que porta identidad
 (un número de serie, IMEI, dirección MAC, identificador de publicidad y similares). En el informe **compartido o exportado**
 esos valores, y sus detalles, se reemplazan con un marcador de redacción para que un
-informe pegado en un lugar público no filtre identificadores personales; la sonda, su
+informe pegado en un lugar público no filtre identificadores personales, la sonda, su
 veredicto y la estructura se conservan. El `last_snapshot.json` **en el dispositivo**,
 legible solo por la aplicación o por root, conserva los valores reales.
 
 ## Leer esto
 
 Un análisis mínimo: itera `results`, lee cada `verdict`, y para una imagen completa alinea
-los `values` por su `lens`. La forma de arriba es estable a lo largo de las versiones; analiza contra
+los `values` por su `lens`. La forma de arriba es estable a lo largo de las versiones, analiza contra
 estos nombres de campo en lugar de posiciones en pantalla.
 
 Consulta [Agentes de IA](es-AI-AGENTS) para saber cómo obtener el archivo en el dispositivo.
@@ -143,4 +171,4 @@ Consulta [Agentes de IA](es-AI-AGENTS) para saber cómo obtener el archivo en el
 
 ---
 
-> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING)._
+> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas, consulta [CONTRIBUTING.md](es-CONTRIBUTING)._

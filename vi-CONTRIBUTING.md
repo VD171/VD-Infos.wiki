@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-CONTRIBUTING) · [العربية](vi-CONTRIBUTING) · [Čeština](vi-CONTRIBUTING) · [Deutsch](vi-CONTRIBUTING) · [Español](vi-CONTRIBUTING) · [فارسی](vi-CONTRIBUTING) · [Français](vi-CONTRIBUTING) · [हिन्दी](vi-CONTRIBUTING) · [Bahasa Indonesia](vi-CONTRIBUTING) · [Italiano](vi-CONTRIBUTING) · [日本語](vi-CONTRIBUTING) · [한국어](vi-CONTRIBUTING) · [Nederlands](vi-CONTRIBUTING) · [Polski](vi-CONTRIBUTING) · [Português](vi-CONTRIBUTING) · [Русский](vi-CONTRIBUTING) · [Svenska](vi-CONTRIBUTING) · [ไทย](vi-CONTRIBUTING) · [Türkçe](vi-CONTRIBUTING) · [Українська](vi-CONTRIBUTING) · Tiếng Việt · [中文](vi-CONTRIBUTING)
+
+---
+
 # Đóng góp
 
 Cảm ơn bạn đã quan tâm tới VD Infos. Các đóng góp được hoan nghênh: danh sách phát hiện, bản dịch,
@@ -13,15 +41,15 @@ Hầu hết những gì ứng dụng tìm kiếm tồn tại dưới dạng **da
 `VDInfos/app/src/main/assets/data/`, không phải dưới dạng mã. Thêm hoặc bớt một mục tiêu là sửa một
 dòng và mở một pull request:
 
-- `*_apps.txt` - một tên gói mỗi dòng.
-- `props.txt` - danh mục thuộc tính hệ thống, `CATEGORY<tab>key`.
-- `spoof_keys.txt` - ma trận cài đặt, `key:TYPE`.
-- `known_certs.txt` - danh mục chứng chỉ ký, `SHA-256<tab>owner` (hash đầy đủ, lấy từ một APK thật
+- `*_apps.txt`, một tên gói mỗi dòng.
+- `props.txt`, danh mục thuộc tính hệ thống, `CATEGORY<tab>key`.
+- `spoof_keys.txt`, ma trận cài đặt, `key:TYPE`.
+- `known_certs.txt`, danh mục chứng chỉ ký, `SHA-256<tab>owner` (hash đầy đủ, lấy từ một APK thật
   bằng `apksigner verify --print-certs`).
-- các tệp `.txt` khác - một mục mỗi dòng (mảnh tên mô-đun kernel, tên tệp, v.v.).
+- các tệp `.txt` khác, một mục mỗi dòng (mảnh tên mô-đun kernel, tên tệp, v.v.).
 
 Dấu `#` bắt đầu một chú thích và các dòng trống được bỏ qua. Một số tệp dồn vài trường ngăn cách bằng
-khoảng trắng hoặc tab mỗi dòng, hoặc các dấu tùy chọn; hãy giữ hình dạng của các dòng đã có sẵn trong
+khoảng trắng hoặc tab mỗi dòng, hoặc các dấu tùy chọn, hãy giữ hình dạng của các dòng đã có sẵn trong
 tệp.
 
 ## Quy tắc nền tảng
@@ -50,7 +78,7 @@ này.
 ## Mã
 
 - Dựng release, không bao giờ debug. Kiểm thử trên một thiết bị thật. Xem [Dựng](vi-BUILDING).
-- Giữ chú thích ra khỏi mã; tên giải thích ý định. Tiêu đề duy nhất là banner giấy phép ở đầu mỗi tệp
+- Giữ chú thích ra khỏi mã, tên giải thích ý định. Tiêu đề duy nhất là banner giấy phép ở đầu mỗi tệp
   nguồn.
 - Khớp với phong cách hiện có và giữ các thay đổi tập trung.
 
@@ -63,4 +91,4 @@ Bằng việc đóng góp, bạn đồng ý rằng đóng góp của bạn đư�
 
 ---
 
-> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến, xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

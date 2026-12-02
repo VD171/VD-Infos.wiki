@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-ARCHITECTURE) · [العربية](vi-ARCHITECTURE) · [Čeština](vi-ARCHITECTURE) · [Deutsch](vi-ARCHITECTURE) · [Español](vi-ARCHITECTURE) · [فارسی](vi-ARCHITECTURE) · [Français](vi-ARCHITECTURE) · [हिन्दी](vi-ARCHITECTURE) · [Bahasa Indonesia](vi-ARCHITECTURE) · [Italiano](vi-ARCHITECTURE) · [日本語](vi-ARCHITECTURE) · [한국어](vi-ARCHITECTURE) · [Nederlands](vi-ARCHITECTURE) · [Polski](vi-ARCHITECTURE) · [Português](vi-ARCHITECTURE) · [Русский](vi-ARCHITECTURE) · [Svenska](vi-ARCHITECTURE) · [ไทย](vi-ARCHITECTURE) · [Türkçe](vi-ARCHITECTURE) · [Українська](vi-ARCHITECTURE) · Tiếng Việt · [中文](vi-ARCHITECTURE)
+
+---
+
 # Kiến trúc
 
 Đây là một bản đồ ở mức cao về cách VD Infos được ghép lại. Nó mô tả hình dạng của ứng dụng, không
@@ -11,7 +39,7 @@ bạn, và việc đọc chúng là của bạn để làm trên chính thiết 
 ## Mục tiêu thiết kế
 
 - **Một giá trị, mọi phương thức.** Với mỗi mẩu thông tin, đọc nó qua mọi phương thức có thể đọc nó
-  và xếp các lần đọc cạnh nhau. Một trình gỡ lỗi đưa bằng chứng lên bề mặt; nó không phán xét.
+  và xếp các lần đọc cạnh nhau. Một trình gỡ lỗi đưa bằng chứng lên bề mặt, nó không phán xét.
 - **Trên thiết bị và yên lặng.** Không mạng, không tài khoản, không công việc ở nền. Ứng dụng chỉ
   chạy khi nó đang mở.
 - **Máy đọc được.** Toàn bộ kết quả là một tài liệu máy đọc được duy nhất, nên một công cụ nhận được
@@ -46,7 +74,7 @@ ui/             Jetpack Compose, Material 3, dynamic colour, live progress
 cpp/            native_probes.cpp: the native lens, dependency-free
 ```
 
-- **Song song.** Các đầu dò trải ra trên một dispatcher với số lượng giấy phép bị giới hạn; kết quả
+- **Song song.** Các đầu dò trải ra trên một dispatcher với số lượng giấy phép bị giới hạn, kết quả
   truyền vào giao diện khi chúng hoàn thành, với một chỉ báo tiến độ trực tiếp.
 - **Không có gì ở nền.** Không dịch vụ và không lần quét theo lịch. Ứng dụng chỉ đọc khi đang mở và
   tự đóng khi bị bỏ nhàn rỗi.
@@ -78,4 +106,4 @@ Hầu hết những gì ứng dụng tìm kiếm tồn tại dưới dạng **da
 
 ---
 
-> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến, xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

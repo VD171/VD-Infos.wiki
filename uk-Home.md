@@ -4,7 +4,7 @@
 
 # VD Infos
 
-  VD INFOS: device method debugger: read every device info by every method, then compare.
+  ======================================================================
 
 ## Документація
 
@@ -21,7 +21,7 @@
 
 Усі мови: [[Languages]]
 
-> 
+> Ця вікі генерується з теки docs/ репозиторію.
 
 <!-- doc-footer -->
 

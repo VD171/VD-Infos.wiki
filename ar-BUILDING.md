@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ar-BUILDING) · العربية · [Čeština](ar-BUILDING) · [Deutsch](ar-BUILDING) · [Español](ar-BUILDING) · [فارسی](ar-BUILDING) · [Français](ar-BUILDING) · [हिन्दी](ar-BUILDING) · [Bahasa Indonesia](ar-BUILDING) · [Italiano](ar-BUILDING) · [日本語](ar-BUILDING) · [한국어](ar-BUILDING) · [Nederlands](ar-BUILDING) · [Polski](ar-BUILDING) · [Português](ar-BUILDING) · [Русский](ar-BUILDING) · [Svenska](ar-BUILDING) · [ไทย](ar-BUILDING) · [Türkçe](ar-BUILDING) · [Українська](ar-BUILDING) · [Tiếng Việt](ar-BUILDING) · [中文](ar-BUILDING)
+
+---
+
 # بناء VD Infos
 
 VD Infos مشروع Android Gradle قياسي: Kotlin وJetpack Compose، مع عدسة أصلية صغيرة بلغة
@@ -23,8 +51,8 @@ C++ مبنية عبر الـ NDK. يمكن للـ CI بناؤه، ويمكنك �
 
 هذا يُنتج **ملفَّي APK**، واحدًا لكل flavor:
 
-- **modern** (`SDK_35`) - الـ sandbox الحديث الصارم، البنية التي تُستخدم.
-- **compat** (`SDK_27`) - هدف API أقدم، للمقارنة جنبًا إلى جنب فقط.
+- **modern** (`SDK_35`), الـ sandbox الحديث الصارم، البنية التي تُستخدم.
+- **compat** (`SDK_27`), هدف API أقدم، للمقارنة جنبًا إلى جنب فقط.
 
 تهبط المخرجات في:
 

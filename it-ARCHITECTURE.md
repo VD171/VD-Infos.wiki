@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](it-ARCHITECTURE) · [العربية](it-ARCHITECTURE) · [Čeština](it-ARCHITECTURE) · [Deutsch](it-ARCHITECTURE) · [Español](it-ARCHITECTURE) · [فارسی](it-ARCHITECTURE) · [Français](it-ARCHITECTURE) · [हिन्दी](it-ARCHITECTURE) · [Bahasa Indonesia](it-ARCHITECTURE) · Italiano · [日本語](it-ARCHITECTURE) · [한국어](it-ARCHITECTURE) · [Nederlands](it-ARCHITECTURE) · [Polski](it-ARCHITECTURE) · [Português](it-ARCHITECTURE) · [Русский](it-ARCHITECTURE) · [Svenska](it-ARCHITECTURE) · [ไทย](it-ARCHITECTURE) · [Türkçe](it-ARCHITECTURE) · [Українська](it-ARCHITECTURE) · [Tiếng Việt](it-ARCHITECTURE) · [中文](it-ARCHITECTURE)
+
+---
+
 # Architettura
 
 Questa è una mappa ad alto livello di come è messo insieme VD Infos. Descrive la forma dell'app,
@@ -11,7 +39,7 @@ lettura davanti a te, e leggerle spetta a te farlo sul tuo dispositivo.
 ## Obiettivi di progettazione
 
 - **Un valore, ogni metodo.** Per ogni singola informazione, leggila attraverso ogni
-  metodo che può leggerla e allinea le letture. Un debugger fa emergere le prove; non
+  metodo che può leggerla e allinea le letture. Un debugger fa emergere le prove, non
   emette giudizi.
 - **Sul dispositivo e silenzioso.** Nessuna rete, nessun account, nessun lavoro in background. L'app funziona
   solo mentre è aperta.
@@ -80,4 +108,4 @@ Gran parte di ciò che l'app cerca risiede come **liste di testo semplice** sott
 
 ---
 
-> _Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VD171. Correzioni e miglioramenti sono benvenuti; vedi [CONTRIBUTING.md](it-CONTRIBUTING)._
+> _Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VD171. Correzioni e miglioramenti sono benvenuti, vedi [CONTRIBUTING.md](it-CONTRIBUTING)._

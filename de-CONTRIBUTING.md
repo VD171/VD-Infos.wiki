@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](de-CONTRIBUTING) · [العربية](de-CONTRIBUTING) · [Čeština](de-CONTRIBUTING) · Deutsch · [Español](de-CONTRIBUTING) · [فارسی](de-CONTRIBUTING) · [Français](de-CONTRIBUTING) · [हिन्दी](de-CONTRIBUTING) · [Bahasa Indonesia](de-CONTRIBUTING) · [Italiano](de-CONTRIBUTING) · [日本語](de-CONTRIBUTING) · [한국어](de-CONTRIBUTING) · [Nederlands](de-CONTRIBUTING) · [Polski](de-CONTRIBUTING) · [Português](de-CONTRIBUTING) · [Русский](de-CONTRIBUTING) · [Svenska](de-CONTRIBUTING) · [ไทย](de-CONTRIBUTING) · [Türkçe](de-CONTRIBUTING) · [Українська](de-CONTRIBUTING) · [Tiếng Việt](de-CONTRIBUTING) · [中文](de-CONTRIBUTING)
+
+---
+
 # Mitwirken
 
 Danke für Ihr Interesse an VD Infos. Beiträge sind willkommen: Erkennungslisten,
@@ -14,12 +42,12 @@ Das meiste, wonach die App sucht, liegt als **reine Textlisten** unter
 `VDInfos/app/src/main/assets/data/`, nicht als Code. Ein Ziel hinzuzufügen oder zu
 entfernen bedeutet, eine Zeile zu bearbeiten und einen Pull Request zu öffnen:
 
-- `*_apps.txt` - ein Paketname pro Zeile.
-- `props.txt` - der System-Eigenschaftskatalog, `CATEGORY<tab>key`.
-- `spoof_keys.txt` - die Einstellungsmatrix, `key:TYPE`.
-- `known_certs.txt` - der Signaturzertifikat-Katalog, `SHA-256<tab>owner` (der
+- `*_apps.txt`, ein Paketname pro Zeile.
+- `props.txt`, der System-Eigenschaftskatalog, `CATEGORY<tab>key`.
+- `spoof_keys.txt`, die Einstellungsmatrix, `key:TYPE`.
+- `known_certs.txt`, der Signaturzertifikat-Katalog, `SHA-256<tab>owner` (der
   vollständige Hash, entnommen aus einem echten APK mit `apksigner verify --print-certs`).
-- andere `.txt`-Dateien - ein Eintrag pro Zeile (Kernelmodul-Namensfragmente, Dateinamen
+- andere `.txt`-Dateien, ein Eintrag pro Zeile (Kernelmodul-Namensfragmente, Dateinamen
   und so weiter).
 
 Ein `#` beginnt einen Kommentar und Leerzeilen werden ignoriert. Einige Dateien packen
@@ -54,7 +82,7 @@ sind). Der Export ist genau dafür gebaut.
 
 - Build release, niemals debug. Testen Sie auf einem echten Gerät. Siehe
   [Bauen](de-BUILDING).
-- Halten Sie Kommentare aus dem Code heraus; Namen erklären die Absicht. Der einzige
+- Halten Sie Kommentare aus dem Code heraus, Namen erklären die Absicht. Der einzige
   Header ist das Lizenzbanner am Anfang jeder Quelldatei.
 - Passen Sie sich dem bestehenden Stil an und halten Sie Änderungen fokussiert.
 
@@ -67,4 +95,4 @@ Durch Ihren Beitrag stimmen Sie zu, dass Ihr Beitrag unter der
 
 ---
 
-> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen, siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

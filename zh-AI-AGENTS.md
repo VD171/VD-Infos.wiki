@@ -2,10 +2,38 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD INFOS  ::  method debugger
+   Read every device info by every method, then compare.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Infos
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Infos.4097379/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](zh-AI-AGENTS) · [العربية](zh-AI-AGENTS) · [Čeština](zh-AI-AGENTS) · [Deutsch](zh-AI-AGENTS) · [Español](zh-AI-AGENTS) · [فارسی](zh-AI-AGENTS) · [Français](zh-AI-AGENTS) · [हिन्दी](zh-AI-AGENTS) · [Bahasa Indonesia](zh-AI-AGENTS) · [Italiano](zh-AI-AGENTS) · [日本語](zh-AI-AGENTS) · [한국어](zh-AI-AGENTS) · [Nederlands](zh-AI-AGENTS) · [Polski](zh-AI-AGENTS) · [Português](zh-AI-AGENTS) · [Русский](zh-AI-AGENTS) · [Svenska](zh-AI-AGENTS) · [ไทย](zh-AI-AGENTS) · [Türkçe](zh-AI-AGENTS) · [Українська](zh-AI-AGENTS) · [Tiếng Việt](zh-AI-AGENTS) · 中文
+
+---
+
 # 面向 AI 代理的 VD Infos
 
-VD Infos **的构建是为了被机器读取，而不仅仅是被人读取**。一个设备方法调试器会产生大量结构化证据 -
-每一个值，通过每一种方法读取，并排排列以供比较 - 而对一个代理来说，这些证据作为数据远比作为截图有用。
+VD Infos **的构建是为了被机器读取，而不仅仅是被人读取**。一个设备方法调试器会产生大量结构化证据,
+每一个值，通过每一种方法读取，并排排列以供比较, 而对一个代理来说，这些证据作为数据远比作为截图有用。
 因此整个结果都以单一的机器可读文档形式提供，并且应用从根基处就是围绕这一点设计的。
 
 如果你是一个 AI 编码助手、一个 LLM 工具、一个分析脚本，或是任何通过 shell 触及设备的自动化，本页就是
@@ -13,7 +41,7 @@ VD Infos **的构建是为了被机器读取，而不仅仅是被人读取**。�
 
 ## 为什么它对代理友好
 
-- **一份文档，而不是一个屏幕。** 整次扫描 - 每个探针、每面镜头、每个裁决 - 是单一的 JSON 对象。无需
+- **一份文档，而不是一个屏幕。** 整次扫描, 每个探针、每面镜头、每个裁决, 是单一的 JSON 对象。无需
   OCR、无需屏幕抓取、无需逐个点开折叠的卡片。
 - **与界面所拥有的是同一份数据。** 该文件不是摘要。它恰是应用内部所持有的：屏幕显示一个折叠项的第一个
   读数，文件则拥有它们全部。
@@ -40,7 +68,7 @@ su -c cat /data/data/ru.vd171.vdinfos/files/last_snapshot.json
 ## 一个典型的代理流程
 
 1. 确保应用已安装（来自 [Releases](https://github.com/VD171/VD-Infos/releases) 的 **SDK_35** APK）。
-2. 触发一次扫描 - 由某人点击扫描，或由某个自动化启动应用的扫描界面 - 并等待它完成。
+2. 触发一次扫描, 由某人点击扫描，或由某个自动化启动应用的扫描界面, 并等待它完成。
 3. 用上面的命令读取 `files/last_snapshot.json`。
 4. 以[导出格式](zh-EXPORT-FORMAT)作为你的模式来解析它：遍历各探针，读取每个的 `verdict`，并把各镜头
    的 `values` 并排排列。
@@ -63,9 +91,9 @@ su -c cat /data/data/ru.vd171.vdinfos/files/last_snapshot.json
 
 ## 相关页面
 
-- [导出格式](zh-EXPORT-FORMAT) - JSON 模式，逐字段。
-- [用户指南](zh-USER-GUIDE) - 安装、扫描与分享。
-- [架构](zh-ARCHITECTURE) - 应用是如何组装起来的。
+- [导出格式](zh-EXPORT-FORMAT), JSON 模式，逐字段。
+- [用户指南](zh-USER-GUIDE), 安装、扫描与分享。
+- [架构](zh-ARCHITECTURE), 应用是如何组装起来的。
 
 <!-- doc-footer -->
 
